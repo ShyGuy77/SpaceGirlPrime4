@@ -1,0 +1,52 @@
+MP4ReCOMP: known limitations of this alpha
+==========================================
+
+What you will probably notice
+-----------------------------
+  - First visits: the first time you enter an area or see a cutscene, there can be brief black flashes, missing objects
+    and stutters while shaders compile. This also affects cutscenes you only see once. It gets much better on repeat
+    visits, because the shaders are then stored on your PC. A new installation starts with none.
+  - Loading: a pause of one or more seconds can happen when a large part of the world loads.
+  - Occasional flicker in some cutscenes and in very busy scenes.
+  - The game's own button pictures and tutorials show Nintendo Switch buttons, whatever controller you use.
+  - Sound: some echo and reverb effects are missing, so a few scenes sound drier than on the Switch.
+
+Anti-aliasing and upscaling
+---------------------------
+  - DLAA, FSR 2 and FSR 3.1 only smooth the picture here. They don't raise the frame rate. Native is the default and
+    the lightest choice.
+  - DLAA on graphics cards with 8 GB: when free graphics memory runs low, MP4ReCOMP switches to Native for the rest of
+    that session to stay stable. This happened on a GeForce RTX 4070 Laptop at 2560x1440 after a while. Your setting
+    is kept, and DLAA is tried again the next time you play.
+  - DLAA in windows larger than 2560x1440, or in unusual window sizes, can cause extra stutters. Fullscreen or a normal
+    window size works better, or use Native.
+  - FSR 3.1 needs Microsoft's Visual C++ Redistributable (see README.txt). What happens on a PC without it has not been
+    tested.
+  - Changing to DLAA or FSR 3.1 needs a restart of the program.
+
+What has been tested, and what hasn't
+-------------------------------------
+Tested: two Windows PCs, with a GeForce RTX 4090 (desktop) and a GeForce RTX 4070 Laptop.
+Not tested yet:
+  - AMD and Intel graphics, and NVIDIA cards without RTX
+  - PCs with 16 GB of memory or less
+  - the N editions of Windows, Windows on ARM, Linux, Proton and Steam Deck
+  - the whole game from start to end. Keep copies of your saves.
+  - game files that are already decrypted (form B in INSTALL.txt) from a real dump. If that stops, use form A or C.
+  - an update that is cut off (for example by a power loss) right at the end, while old files are being removed. If the
+    program doesn't work after that, double-click ROLLBACK.cmd.
+
+Rare problems
+-------------
+  - The game has stopped during the opening movies a few times in testing, and it could not be reproduced on purpose.
+    Close it and start it again. Screen recorders and overlays were running when it happened; closing them may help.
+  - If you go back to the launcher and play again without closing the program, a diagnostic report covers both sessions
+    and the time in between. Its longest pause can then be the time you spent in the launcher.
+
+Not included
+------------
+  - The Switch 2 Edition, other game versions, and compressed game files (.xcz, .nsz, .ncz)
+  - DLSS Super Resolution and frame generation
+  - A save manager: the saves are plain files in the save folder
+  - An automatic update check: look at the releases page, then install the ZIP you downloaded
+  - A digital signature, so Windows may warn you when you start the program

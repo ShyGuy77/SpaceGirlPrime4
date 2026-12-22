@@ -1,0 +1,41 @@
+MP4ReCOMP: changes
+==================
+
+MP4-0.3.0-alpha (first public alpha, December 2026)
+---------------------------------------------------
+The first version meant for other people's PCs.
+
+Setup
+  - Everything Prepare needs is in the download: no other compiler or Python has to be installed.
+  - Takes your own game and update files (.xci / .nsp) with your own keys, already decrypted files, or an extracted game
+    folder. The folder is checked before anything is copied.
+  - Prepare can be cancelled and resumed, and says what it is doing up to the last step.
+  - Verify / Repair, Rebuild, and moving the whole folder work without preparing the game again from the start.
+  - Local updates from a ZIP, with a checked backup, a way back to the previous version, and ROLLBACK.cmd for
+    emergencies.
+  - Optional DLAA for RTX graphics cards, built on your own PC after you accept NVIDIA's license.
+
+Launcher and controls
+  - Controller first: the mouse pointer stays free. Keyboard and mouse is a separate mode; click to capture the mouse,
+    Esc to release it.
+  - Fixed: closing the settings with a button or trigger held down no longer triggers an action in the game.
+  - Fixed: a window dragged to a second monitor stays there.
+  - Diagnostics has its own page at the top right, with a report you can review before you save it.
+  - A first-start note about the controls and about first-visit shader stutters.
+  - The unfinished Saves page is hidden.
+
+
+Earlier development versions (never published)
+----------------------------------------------
+MP4-0.2.10   Diagnostic reports say "unknown" instead of zero for things that were not measured.
+MP4-0.2.9    Black bursts at the start of cutscenes in areas you already know are fixed.
+MP4-0.2.8    DLAA no longer stutters during Morph Ball transitions at common resolutions.
+MP4-0.2.7    Sky flash when leaving Morph Ball fixed, and objects missing in the Chrono Tower fixed.
+MP4-0.2.6    DLAA keeps more of its work in memory: fewer stutters.
+MP4-0.2.5    Crackling in movies fixed, missing equalizer added, cleaner loud sounds.
+MP4-0.2.4    Diagnostics page and report.
+MP4-0.2.3    Safety and stability fixes after a full code review. First portable installation.
+MP4-0.2.2    Far fewer first-visit flashes.
+MP4-0.2.1    Repeat visits no longer flash.
+MP4-0.2.0    New launcher and settings; DLAA, FSR 2 and FSR 3.1 in the settings.
+MP4-0.1.21   From the first boot to 60 frames per second in the game, with sound, saves and controllers.

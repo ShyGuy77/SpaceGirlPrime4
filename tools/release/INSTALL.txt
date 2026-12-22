@@ -1,0 +1,109 @@
+MP4ReCOMP: installation guide
+=============================
+
+1. Get your game files ready
+----------------------------
+MP4ReCOMP needs the Switch 1 version of Metroid Prime 4: Beyond with update 1.1.0, in one folder in any of three forms:
+
+A. One folder with your Switch 1 base game (.xci or .nsp), your 1.1.0 update (.nsp or .xci), and your own Switch
+   prod.keys (plus title.keys if your .nsp has no common ticket):
+
+  <your folder>\game.xci (or .nsp)
+  <your folder>\update-1.1.0.nsp (or .xci)
+  <your folder>\prod.keys                                      (your own keys; read in memory only, never copied)
+
+B. One folder with an already-decrypted base game and 1.1.0 update (.xci or .nsp). No keys needed.
+
+C. One folder with the game's extracted files, with update 1.1.0 already applied. No keys needed:
+
+  <your folder>\exefs\main  sdk  subsdk0  rtld  main.npdm      (these five files, nothing else)
+  <your folder>\romfs.bin                                      (28,167,095,296 bytes)
+
+Not accepted: compressed packages (.xcz, .nsz, .ncz), other game versions, and the Switch 2 Edition.
+
+MP4ReCOMP doesn't come with a game or with keys and can't help you get them.
+
+
+2. Unpack MP4ReCOMP
+-------------------
+  - Extract the whole ZIP into a new folder you can write to, on a drive with about 40 GB free. Not Program Files, and
+    not inside your game folder.
+  - Start mp4recomp.exe. It isn't signed yet, so Windows may show a warning before it runs.
+
+
+3. Prepare the game (once)
+--------------------------
+  - Choose your game folder on the Play page. MP4ReCOMP checks it first and says so if something is missing or doesn't
+    match. Your game folder must not be inside MP4ReCOMP's own folder.
+  - If you have an RTX graphics card and want DLAA, switch it on there now, or add it later (see README.txt).
+  - Press Prepare. It copies the game data, checks every file against the expected SHA-256, and compiles the game's
+    code. On a fast desktop PC this took about 20 minutes; a slower PC needs longer. Your PC will be busy meanwhile.
+  - You can cancel. Finished work is kept, and Resume carries on from there. "Discard incomplete files" frees the space
+    instead.
+  - The last step links and checks the game. It shows no percentage and can take a few minutes.
+
+
+4. Play
+-------
+  - Press Play. The first start builds shaders and takes longer than later ones.
+  - Settings in the game: F1, Guide / Home, or Back + Start on a controller.
+  - A controller is the default. For keyboard and mouse, change Settings > Controls > Input mode, then click into the
+    game window. Esc releases the mouse.
+  - "Quit to Launcher" in the settings returns to the start screen.
+  - The first time you enter an area, expect brief black flashes, missing objects or stutters while shaders compile.
+
+
+5. Your saves
+-------------
+Saves are in the save folder next to mp4recomp.exe. Copy that folder somewhere safe from time to time, and always
+before you update. Settings are in larecomp.ini, the shader cache is in cache\.
+
+
+6. Move, repair or rebuild
+--------------------------
+  - Moving: you can move or rename the whole MP4ReCOMP folder, also to another drive. Keep prepare\, save\, cache\ and
+    larecomp.ini together.
+  - Settings > Game > "Verify / Repair" checks the game data and fixes a missing or damaged build without copying the
+    28 GB again.
+  - Settings > Game > "Rebuild..." compiles everything again. Your working build stays playable until the new one has
+    been checked.
+  Neither deletes saves, settings or shader caches.
+
+
+7. Update
+---------
+  - Copy your save folder first.
+  - New versions are published at https://github.com/ShyGuy77/SpaceGirlPrime4/releases
+    ("Open releases page" in Settings > Game opens it).
+  - Settings > Game > "Install local update..." and choose the ZIP of the new version. MP4ReCOMP checks the ZIP and
+    every file in it before it changes anything, and keeps your saves, settings, shader cache, game data and optional
+    DLAA files. It says beforehand if the game code has to be compiled again.
+  - The checks show that the files are complete and undamaged. They don't prove who made them, because the packages are
+    not signed. Only use a ZIP from a place you trust.
+
+
+8. Go back to the previous version
+----------------------------------
+  - Every update first saves a checked backup of the version you had. Settings > Game > "Roll back..." restores it and
+    keeps newer saves.
+  - If mp4recomp.exe doesn't start any more after an update or a power loss, close it and double-click ROLLBACK.cmd in
+    this folder. It uses only what Windows has built in.
+
+
+9. If something goes wrong
+--------------------------
+  - Prepare stopped: the start screen says why. Details are in prepare\status\prepare.log.
+  - The program says files are damaged: extract the ZIP again into a new folder. SHA256SUMS lists what every file should
+    be.
+  - The game: Diagnostics (top right in the launcher) shows the logs. mp4recomp.log next to the program is the latest.
+    "Export Report (.zip)..." makes a report you can read before you share it. Nothing is uploaded.
+    To report a bug: https://github.com/ShyGuy77/SpaceGirlPrime4/issues
+  - Check KNOWN-LIMITATIONS.txt first: it may already be listed there.
+Never share your game files, keys, or anything from prepare\work, prepare\game, prepare\build, prepare\updates, or
+prepare\rollback.
+
+
+10. Remove MP4ReCOMP
+--------------------
+Copy your save folder if you want to keep it, then delete the MP4ReCOMP folder. If you added DLAA, also delete
+%LOCALAPPDATA%\MP4ReCOMP. Your own game folder was never changed.

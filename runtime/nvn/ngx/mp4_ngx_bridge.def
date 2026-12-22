@@ -1,0 +1,11 @@
+; MP4ReCOMP: what mp4_ngx_bridge.dll exports (runtime/nvn/mp4_ngx.h; loaded by vulkan/mp4_ngx_loader.c)
+EXPORTS
+    mp4ngx_abi
+    mp4ngx_set_log
+    mp4ngx_status
+    mp4ngx_available
+    mp4ngx_instance_extensions
+    mp4ngx_device_extensions
+    mp4ngx_init
+    mp4ngx_shutdown
+    mp4ngx_evaluate

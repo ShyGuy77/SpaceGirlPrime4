@@ -1,0 +1,563 @@
+#include "settings.h"
+
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+#include <ctype.h>
+
+#include "hle.h"
+#include "input_bind.h"
+#include "paths.h"
+#ifdef _WIN32
+#include <windows.h>
+#endif
+
+#define SETTINGS_FILE settings_file()
+
+// LARECOMP_SETTINGS=<path>: another settings file (test runs never touch the player's larecomp.ini)
+// AUD01-019: larecomp.ini is in the data root by its full path (the working directory is the data root, except
+// briefly while a data folder move goes back to the start folder: runtime/paths.c)
+static const char *settings_file(void) {
+    const char *e = getenv("LARECOMP_SETTINGS");
+    if (e && *e) return e;
+    static char path[1100];
+    const char *root = rt_data_root();
+    if (!root || !*root) return "larecomp.ini";
+    snprintf(path, sizeof path, "%s/larecomp.ini", root);
+    return path;
+}
+
+const char *const g_enemy_colour_modes[N_ENEMY_COLOUR_MODES] = {"Off", "Random per seed", "Random every load"};
+static const char *const k_enemy_colour_keys[N_ENEMY_COLOUR_MODES] = {"off", "seed", "load"};  // (larecomp.ini)
+const char *const g_screen_filters[N_SCREEN_FILTERS] = {"Off", "Game Boy", "Game Boy Color", "Grayscale"};
+static const char *const k_screen_filter_keys[N_SCREEN_FILTERS] = {"off", "gameboy", "gameboy_color", "grayscale"};  // (else: off)
+
+unsigned g_gpu_vendor;
+bool gpu_feature_on(int feature, const char *env) {
+    const char *e = env ? getenv(env) : NULL;
+    if (e && *e) return atoi(e) != 0;
+    int cs = feature >= 0 && feature < GPU_COMPAT_N ? g_settings.gpu_compat[feature] : GPU_AUTO;
+    if (cs != GPU_AUTO) return cs == GPU_ON;
+    // Auto: on, but robust access 2 on AMD GPUs - with it the RX 9070 XT on driver 26.10.1 lost the device entering the
+    // world ("read invalid 0xbeefdeadc000", #39: restored alone of the four, it crashed; the other three didn't)
+    return !(g_gpu_vendor == 0x1002 && feature == GPU_ROBUST2);
+}
+
+Settings g_settings = {
+    .aspect = ASPECT_UNLOCKED,
+    .fullscreen = false,
+    .screen_mode = SCREEN_WINDOWED,
+    .window_resolution = WINDOW_RES_AUTO,
+    .volume = 1.0f,
+    .reverb = true,
+    .movie_audio = true,
+    .rumble = true,
+    .rumble_strength = 100,
+    .controller_light = true,
+    .menu_confirm = MENU_CONFIRM_CONTROLLER,
+    .show_fps = false,
+    .auto_save_backup = true,  // custom: optional rolling save snapshots
+    // v0.1.12-custom.1: tested stability profile (can be overridden in Rendering > Compatibility).
+    .gpu_compat = {[GPU_OVERLAP] = GPU_OFF, [GPU_RECORDER] = GPU_OFF},
+    .tex_hd = true,
+    .tex_hd_cache_mb = 512,  // HF9: asynchronous HD texture RAM budget
+    .taa_render = 100,       // Legacy ZA default
+    .mp4_upscale = MP4_TAA_NATIVE,
+    .mp4_fsr_sharpness = 0,
+    .aniso_level = 0,
+    .shadow_res = 1,
+    .shadow_sharp = 1,
+    .gtao_strength = 100,
+    .ssgi_strength = 100,
+    .inv_keys = true,
+    .tracker = true,
+    .tracker_filters = -1,
+    .chaos_letters = CHAOS_LETTERS_MAP,
+    .diff_damage = 1.0f,
+    .input_mode = INPUT_MODE_CONTROLLER,
+    .mouse_camera = MOUSE_CAM_CAPTURED,
+    .mouse_sens = 1.0f,
+    .walk_speed = 1.0f,
+    .walk_speed_dungeons = false,
+    .upscaler = UPSCALE_SHARP,  // (MetalFX on macOS, AMD FSR 1 on Windows)
+    .upscaler_auto = true,
+    .res_auto = true,
+    .hdr_peak = 600,
+    .hdr_paper = 200,
+    .livesplit_host = "localhost:16834",
+#ifndef __APPLE__
+    .bg_input = true,  // (as before the setting; on macOS it needs Input Monitoring permission, so Off there)
+#endif
+};
+
+// The game's own text languages: its RomFS carries these per region (regionUS/USen|USes|USfr, regionEU/EUen|EUes|...,
+// regionJP/JPja, regionKR/KRkr, regionTW/TWch, regionCN/CNch), and the game picks one from the system language it
+// reads back (runtime/services/am.c), exactly as it does on the console. Codes as the Switch reports them, except for
+// the Chinese ones: the game only recognizes zh-Hans / zh-Hant and falls back to Japanese when told zh-CN / zh-TW.
+const char *const g_language_codes[N_LANGUAGES] = {"auto", "ja", "en-US", "es", "fr", "de", "it", "nl", "ru", "ko",
+                                                   "zh-Hans", "zh-Hant"};
+const char *const g_language_names[N_LANGUAGES] = {"Auto", "Japanese", "English", "Spanish", "French", "German",
+                                                   "Italian", "Dutch", "Russian", "Korean", "Chinese (Simplified)",
+                                                   "Chinese (Traditional)"};
+
+// LANG_AUTO: the host's own language (LANG=es_ES.UTF-8 -> es), en-US when it is none of the game's. Linux only:
+// macOS / Windows apps get no locale variables from the system, so Auto is English there (pick one in settings).
+static const char *host_language(void) {
+#ifndef __linux__
+    return "en-US";
+#endif
+    const char *e = getenv("LC_ALL");
+    if (!e || !*e) e = getenv("LC_MESSAGES");
+    if (!e || !*e) e = getenv("LANG");
+    if (!e || !*e || !strcmp(e, "C") || !strcmp(e, "POSIX")) return "en-US";
+    if (!strncmp(e, "zh", 2) && (!e[2] || strchr("_-.@", e[2]))) {
+        char locale[64];
+        snprintf(locale, sizeof locale, "%s", e);
+        locale[strcspn(locale, ".@")] = 0;
+        for (char *p = locale; *p; ++p) *p = (char)tolower((unsigned char)*p);
+        bool traditional = false;
+        char *next;
+        for (char *part = strtok_r(locale, "_-", &next); part; part = strtok_r(NULL, "_-", &next)) {
+            // An explicit script takes precedence over the region, e.g. zh-Hans-HK.
+            if (!strcmp(part, "hant")) return "zh-Hant";
+            if (!strcmp(part, "hans")) return "zh-Hans";
+            if (!strcmp(part, "tw") || !strcmp(part, "hk") || !strcmp(part, "mo")) traditional = true;
+        }
+        return traditional ? "zh-Hant" : "zh-Hans";
+    }
+    char l[8] = {0};
+    size_t n = 0;
+    for (const char *p = e; *p && *p != '.' && *p != '@' && *p != '_' && n < sizeof l - 1; p++) l[n++] = *p;
+    static const struct { const char *loc, *code; } map[] = {{"ja", "ja"}, {"ko", "ko"}, {"ru", "ru"}, {"nl", "nl"},
+                                                             {"de", "de"}, {"it", "it"}, {"fr", "fr"}, {"es", "es"}};
+    for (size_t i = 0; i < sizeof map / sizeof *map; i++)
+        if (!strcmp(l, map[i].loc)) return map[i].code;
+    return "en-US";
+}
+
+const char *settings_language(void) {
+    int i = g_settings.language;
+    return i > LANG_AUTO && i < N_LANGUAGES ? g_language_codes[i] : host_language();
+}
+
+const char *settings_language_name(void) {
+    const char *c = settings_language();
+    for (int i = 0; i < N_LANGUAGES; i++)
+        if (!strcmp(c, g_language_codes[i])) return g_language_names[i];
+    return "English";
+}
+
+int g_default_upscaler = UPSCALE_SHARP;
+static const char *const sharpen_names[SHARPEN_N] = {"auto", "off", "low", "medium", "high"};  // (the ini)
+int g_default_res_mode = RES_MATCH;
+bool g_gpu_integrated;
+
+static const char *res_name(int m) {
+    static char n[8];
+    if (m >= 1 && m <= 8) { snprintf(n, sizeof n, "%dx", m); return n; }
+    return m == RES_X15 ? "1.5x" : m == RES_DYNAMIC ? "dynamic" : m == RES_Q75 ? "75%" : m == RES_Q50 ? "50%" : m == RES_Q25 ? "25%" : "match";
+}
+
+void settings_resolve_defaults(bool integrated) {
+    const char *e = getenv("LARECOMP_INTEGRATED");
+    if (e && *e) integrated = atoi(e) != 0;
+    g_gpu_integrated = integrated;
+    g_default_upscaler = integrated ? UPSCALE_BILINEAR : UPSCALE_SHARP;
+    g_default_res_mode = RES_MATCH;  // (Dynamic is not a default until it is reliable: user 2026-10-18)
+    if (g_settings.upscaler_auto) g_settings.upscaler = g_default_upscaler;
+    if (g_settings.res_auto) g_settings.res_mode = g_default_res_mode;
+    static const char *const mp4_taa_names[MP4_TAA_COUNT] = {"native", "dlaa", "fsr2", "fsr3.1"};
+    int m = g_settings.mp4_upscale >= 0 && g_settings.mp4_upscale < MP4_TAA_COUNT ? g_settings.mp4_upscale : MP4_TAA_NATIVE;
+    LOG("[settings] %s GPU: upscaler %s (%s), resolution %s (%s), anti-aliasing %s, temporal_aa %s, aniso %dx\n",
+        integrated ? "integrated" : "discrete / other",
+        g_settings.upscaler == UPSCALE_BILINEAR ? "bilinear" : g_settings.upscaler == UPSCALE_FSR1 ? "fsr1" : "metalfx",
+        g_settings.upscaler_auto ? "default" : "chosen", res_name(g_settings.res_mode), g_settings.res_auto ? "default" : "chosen",
+        g_settings.antialias == AA_SMAA ? "smaa" : "off", mp4_taa_names[m], g_settings.aniso_level);
+}
+
+void settings_load(void) {
+    static bool loaded;
+    if (loaded) return;
+    loaded = true;
+    FILE *f = fopen(SETTINGS_FILE, "r");
+    if (!f) return;
+    char line[1200];
+    bool tip_key = false, aspect_key = false;
+    bool screen_mode_v2_seen = false;
+    bool aniso_level_seen = false;
+    while (fgets(line, sizeof line, f)) {
+        line[strcspn(line, "\r\n")] = 0;
+        char key[64];
+        char val[1024] = {0};  // (1024: mods_order / mods_off list several folder names)
+        int fields = sscanf(line, " %63[^= ] = %1023[^\n]", key, val);
+        if (fields < 1) continue;
+        if (!strcmp(key, "rando_seed")) {
+            strlcpy(g_settings.rando_seed, val, sizeof g_settings.rando_seed);
+            continue;
+        }
+        // (the start screen's keys: an empty value is valid - no mods off, no order)
+        if (!strcmp(key, "mods_order")) { strlcpy(g_settings.mods_order, val, sizeof g_settings.mods_order); continue; }
+        if (!strcmp(key, "mods_off")) { strlcpy(g_settings.mods_off, val, sizeof g_settings.mods_off); continue; }
+        if (!strcmp(key, "launcher_language")) {
+            g_settings.ui_lang = !strcmp(val, "pt") ? UI_LANG_PT : !strcmp(val, "en") ? UI_LANG_EN : UI_LANG_AUTO;
+            continue;
+        }
+        if (fields != 2) continue;
+        if (!strcmp(key, "aspect")) g_settings.aspect = !strcmp(val, "original") ? ASPECT_ORIGINAL : ASPECT_UNLOCKED;
+        // Legacy fullscreen=1 may have been inherited from the pre-Screen-Mode build.
+        // New installations and one-time migrations start Windowed unless screen_mode is explicitly set.
+        else if (!strcmp(key, "fullscreen")) { /* superseded by screen_mode */ }
+        else if (!strcmp(key, "screen_mode_revision")) { screen_mode_v2_seen = !strcmp(val, "2"); }
+        else if (!strcmp(key, "screen_mode")) {
+            g_settings.screen_mode = !strcmp(val, "fullscreen") ? SCREEN_FULLSCREEN :
+                                     !strcmp(val, "borderless") ? SCREEN_BORDERLESS : SCREEN_WINDOWED;
+        }
+        else if (!strcmp(key, "window_resolution")) g_settings.window_resolution = window_resolution_parse(val);
+        else if (!strcmp(key, "volume")) g_settings.volume = (float)atof(val);
+        else if (!strcmp(key, "reverb")) g_settings.reverb = atoi(val) != 0;
+        else if (!strcmp(key, "movie_audio")) g_settings.movie_audio = atoi(val) != 0;
+        else if (!strcmp(key, "show_fps")) g_settings.show_fps = atoi(val) != 0;
+        else if (!strcmp(key, "auto_save_backup")) g_settings.auto_save_backup = atoi(val) != 0;
+        else if (!strcmp(key, "fps60")) g_settings.fps60 = atoi(val) != 0;
+        else if (!strcmp(key, "fps60_lock")) g_settings.fps60_lock = atoi(val) != 0;
+        else if (!strcmp(key, "hdr")) g_settings.hdr = atoi(val) != 0;
+        else if (!strcmp(key, "hdr_peak_nits")) { int n = atoi(val); g_settings.hdr_peak = n < 200 ? 200 : n > 10000 ? 10000 : n; }
+        else if (!strcmp(key, "hdr_paper_white_nits")) { int n = atoi(val); g_settings.hdr_paper = n < 80 ? 80 : n > 500 ? 500 : n; }
+        else if (!strcmp(key, "present_mode")) g_settings.present_fifo = !strcmp(val, "fifo");
+        else if (!strncmp(key, "gpu_", 4)) {  // Compatibility: gpu_dynamic_vertex / gpu_overlap / ... = auto|on|off
+            static const char *const names[GPU_COMPAT_N] = {"gpu_dynamic_vertex", "gpu_overlap", "gpu_straight_shaders", "gpu_xfb_mirror",
+            "gpu_robust_access", "gpu_texture_prefetch", "gpu_prepare_shaders", "gpu_pages_outside", "gpu_recorder"};
+            for (int i = 0; i < GPU_COMPAT_N; i++)
+                if (!strcmp(key, names[i])) g_settings.gpu_compat[i] = !strcmp(val, "on") ? GPU_ON : !strcmp(val, "off") ? GPU_OFF : GPU_AUTO;
+        }
+        else if (!strcmp(key, "aniso16")) g_settings.aniso16 = atoi(val) != 0;
+        else if (!strcmp(key, "aniso_level")) {
+            int v = atoi(val);
+            g_settings.aniso_level = v >= 16 ? 16 : v >= 8 ? 8 : v >= 4 ? 4 : v >= 2 ? 2 : 0;
+            aniso_level_seen = true;
+        }
+        else if (!strcmp(key, "operation_mode")) g_settings.opmode = !strcmp(val, "handheld") ? 2 : !strcmp(val, "docked") ? 1 : 0;
+        else if (!strcmp(key, "dynamic_res")) g_settings.game_drs = !strcmp(val, "game");
+        else if (!strcmp(key, "tex_hd")) g_settings.tex_hd = atoi(val) != 0;
+        else if (!strcmp(key, "tex_hd_cache_mb")) { int v = atoi(val); g_settings.tex_hd_cache_mb = v < 0 ? 0 : v > 8192 ? 8192 : v; }
+        else if (!strcmp(key, "shadow_resolution")) { int v = atoi(val); g_settings.shadow_res = v < 1 ? 1 : v > 4 ? 4 : v; }
+        else if (!strcmp(key, "shadow_sharpness")) { int v = atoi(val); g_settings.shadow_sharp = v < 1 ? 1 : v > 4 ? 4 : v; }
+        else if (!strcmp(key, "ambient_occlusion")) { int v = atoi(val); g_settings.gtao = v < 0 ? 0 : v > 3 ? 3 : v; }
+        else if (!strcmp(key, "ambient_occlusion_strength")) { int v = atoi(val); g_settings.gtao_strength = v < 25 ? 25 : v > 100 ? 100 : v; }
+        else if (!strcmp(key, "indirect_light")) { int v = atoi(val); g_settings.ssgi = v < 0 ? 0 : v > 3 ? 3 : v; }
+        else if (!strcmp(key, "indirect_light_strength")) { int v = atoi(val); g_settings.ssgi_strength = v < 50 ? 50 : v > 300 ? 300 : v; }
+        else if (!strcmp(key, "water_reflections")) g_settings.water_ssr = atoi(val) != 0;
+        else if (!strcmp(key, "water_reflection_method")) { int v = atoi(val); g_settings.water_mode = v < 0 ? 0 : v > 2 ? 2 : v; }
+        else if (!strcmp(key, "water_depth")) g_settings.water_depth = atoi(val) != 0;
+        else if (!strcmp(key, "water_caustics")) g_settings.water_caustics = atoi(val) != 0;
+        else if (!strcmp(key, "water_vivid")) g_settings.water_vivid = atoi(val) != 0;
+        else if (!strcmp(key, "tex_dump")) g_settings.tex_dump = atoi(val) != 0;
+        else if (!strcmp(key, "resolution")) {  // (auto: never chosen, the GPU's default)
+            int n = atoi(val);
+            g_settings.res_auto = !strcmp(val, "auto");
+            if (g_settings.res_auto) { g_settings.res_mode = g_default_res_mode; continue; }
+            g_settings.res_mode = !strcmp(val, "1.5x") ? RES_X15 :
+                                  !strcmp(val, "dynamic") ? RES_DYNAMIC : (!strcmp(val, "75%") || !strcmp(val, "67%")) ? RES_Q75 :
+                                  !strcmp(val, "50%") ? RES_Q50 : !strcmp(val, "25%") ? RES_Q25 :
+                                  (n >= 1 && n <= 4) ? n : n > 4 ? 4 : RES_MATCH;  // (5x-8x were removed)
+        }
+        else if (!strcmp(key, "upscaler")) {  // (metalfx / fsr1: this OS's; auto: never chosen, the GPU's default)
+            g_settings.upscaler_auto = !strcmp(val, "auto");
+            if (!g_settings.upscaler_auto) g_settings.upscaler = !strcmp(val, "bilinear") ? UPSCALE_BILINEAR : UPSCALE_SHARP;
+            else g_settings.upscaler = g_default_upscaler;
+        }
+        else if (!strcmp(key, "antialias")) g_settings.antialias = !strcmp(val, "off") ? AA_OFF : AA_SMAA;  // ("fxaa": SMAA now)
+        else if (!strcmp(key, "sharpening")) {
+            for (int i = 0; i < SHARPEN_N; i++) if (!strcmp(val, sharpen_names[i])) g_settings.sharpen = i;
+        }
+        else if (!strcmp(key, "temporal_aa")) {
+            // Legacy ZA key kept readable without breaking old INIs; MP4 uses mp4_upscale.
+            g_settings.taa = false;
+            g_settings.dlaa = false;
+        }
+        else if (!strcmp(key, "mp4_upscale")) {
+            if (!strcmp(val, "dlaa")) g_settings.mp4_upscale = MP4_TAA_DLAA;
+            else if (!strcmp(val, "fsr2")) g_settings.mp4_upscale = MP4_TAA_FSR2;
+            else if (!strcmp(val, "fsr3") || !strcmp(val, "fsr31") || !strcmp(val, "fsr3.1")) g_settings.mp4_upscale = MP4_TAA_FSR31;
+            else g_settings.mp4_upscale = MP4_TAA_NATIVE;
+        }
+        else if (!strcmp(key, "mp4_fsr_sharpness")) {
+            int v = atoi(val);
+            g_settings.mp4_fsr_sharpness = v < 0 ? 0 : v > 100 ? 100 : v;
+        }
+        else if (!strcmp(key, "temporal_aa_render")) {
+            int v = atoi(val); g_settings.taa_render = v >= 50 && v <= 100 ? v : 100;
+        }
+        else if (!strcmp(key, "inv_keys")) g_settings.inv_keys = atoi(val) != 0;
+        else if (!strcmp(key, "dpad_move")) g_settings.dpad_move = atoi(val) != 0;
+        else if (!strcmp(key, "rumble")) g_settings.rumble = atoi(val) != 0;
+        else if (!strcmp(key, "rumble_strength")) g_settings.rumble_strength = atoi(val);
+        else if (!strcmp(key, "controller_light")) g_settings.controller_light = atoi(val) != 0;
+        else if (!strcmp(key, "background_input")) g_settings.bg_input = atoi(val) != 0;
+        else if (!strcmp(key, "move_360")) g_settings.move_360 = atoi(val) != 0;
+        else if (!strcmp(key, "input_mode")) g_settings.input_mode = !strcmp(val, "kbm") ? INPUT_MODE_KBM : INPUT_MODE_CONTROLLER;
+        else if (!strcmp(key, "last_controller")) strlcpy(g_settings.last_controller, val, sizeof g_settings.last_controller);
+        else if (!strcmp(key, "mouse_camera")) g_settings.mouse_camera = !strcmp(val, "off") ? MOUSE_CAM_OFF : !strcmp(val, "hold") ? MOUSE_CAM_HOLD : MOUSE_CAM_CAPTURED;
+        else if (!strcmp(key, "mouse_sens")) g_settings.mouse_sens = (float)atof(val);
+        else if (!strcmp(key, "rstick_snap")) { int d = atoi(val); g_settings.rstick_snap = d < 0 ? 0 : d > 30 ? 30 : d; }
+        else if (!strcmp(key, "blur_removal")) g_settings.blur_removal = atoi(val) != 0;
+        else if (!strcmp(key, "hide_hero_icon")) g_settings.hide_hero_icon = atoi(val) != 0;
+        else if (!strcmp(key, "mirror_mode")) g_settings.mirror_mode = atoi(val) != 0;
+        else if (!strcmp(key, "prompts")) g_settings.prompts = !strcmp(val, "nintendo") ? PROMPTS_NINTENDO : !strcmp(val, "xbox") ?
+                                                              PROMPTS_XBOX : !strcmp(val, "playstation") ? PROMPTS_PLAYSTATION : !strcmp(val, "keyboard") ? PROMPTS_KEYBOARD : !strcmp(val, "steamdeck") ? PROMPTS_STEAMDECK : PROMPTS_AUTO;
+        else if (!strcmp(key, "menu_confirm")) g_settings.menu_confirm = !strcmp(val, "game") ? MENU_CONFIRM_GAME
+                                                                                                  : MENU_CONFIRM_CONTROLLER;
+        else if (!strcmp(key, "language")) {  // ("auto" or one of the game's codes; anything else: auto)
+            // (zh-CN / zh-TW: what a settings file from before this wrote; the game reads zh-Hans / zh-Hant)
+            const char *v = !strcmp(val, "zh-CN") ? "zh-Hans" : !strcmp(val, "zh-TW") ? "zh-Hant" : val;
+            g_settings.language = LANG_AUTO;
+            for (int i = 1; i < N_LANGUAGES; i++)
+                if (!strcmp(v, g_language_codes[i])) g_settings.language = i;
+        }
+        else if (!strcmp(key, "tracker")) g_settings.tracker = atoi(val) != 0;
+        else if (!strcmp(key, "tracker_filters")) g_settings.tracker_filters = atoi(val);
+        else if (!strcmp(key, "menu_tip_seen")) g_settings.menu_tip_seen = atoi(val) != 0, tip_key = true;
+        else if (!strcmp(key, "aspect_asked")) g_settings.aspect_asked = atoi(val) != 0, aspect_key = true;
+        else if (!strcmp(key, "onedrive_kept")) g_settings.onedrive_kept = atoi(val) != 0;
+        else if (!strcmp(key, "chaos_letters"))
+            g_settings.chaos_letters = !strcmp(val, "off") ? CHAOS_LETTERS_OFF : !strcmp(val, "explored") ? CHAOS_LETTERS_EXPLORED : CHAOS_LETTERS_MAP;
+        else if (!strcmp(key, "cheat_hearts")) g_settings.cheat_hearts = atoi(val) != 0;
+        else if (!strcmp(key, "cheat_ammo")) g_settings.cheat_ammo = atoi(val) != 0;
+        else if (!strcmp(key, "cheat_rupees")) g_settings.cheat_rupees = atoi(val) != 0;
+        else if (!strcmp(key, "cheat_hookshot")) g_settings.cheat_hookshot = atoi(val) != 0;
+        else if (!strcmp(key, "no_buff_drops")) g_settings.no_buff_drops = atoi(val) != 0;
+        else if (!strcmp(key, "diff_damage")) g_settings.diff_damage = (float)atof(val);
+        else if (!strcmp(key, "walk_speed")) g_settings.walk_speed = (float)atof(val);
+        else if (!strcmp(key, "walk_speed_dungeons")) g_settings.walk_speed_dungeons = atoi(val) != 0;
+        else if (!strcmp(key, "diff_ohko")) g_settings.diff_ohko = atoi(val) != 0;
+        else if (!strcmp(key, "diff_hero")) g_settings.diff_hero = atoi(val) != 0;
+        else if (!strcmp(key, "timer")) g_settings.timer = atoi(val) != 0;
+        else if (!strcmp(key, "timer_position")) g_settings.timer_pos = !strcmp(val, "right") ? TIMER_POS_RIGHT : TIMER_POS_LEFT;
+        else if (!strcmp(key, "livesplit")) g_settings.livesplit = atoi(val) != 0;
+        else if (!strcmp(key, "rando_options")) strlcpy(g_settings.rando_options, val, sizeof g_settings.rando_options);
+        else if (!strcmp(key, "livesplit_host")) strlcpy(g_settings.livesplit_host, val, sizeof g_settings.livesplit_host);
+        else if (!strcmp(key, "tunic")) col_parse(&g_settings.tunic, val);  // (colour rows: runtime/cosmetic_colour.c)
+        else if (!strcmp(key, "hearts")) col_parse(&g_settings.hearts, val);
+        else if (!strcmp(key, "hair")) col_parse(&g_settings.hair, val);
+        else if (!strcmp(key, "shield")) col_parse(&g_settings.shield, val);
+        else if (!strcmp(key, "skin")) col_parse(&g_settings.skin, val);
+        else if (!strcmp(key, "leaves")) col_parse(&g_settings.leaves, val);
+        else if (!strcmp(key, "grass")) col_parse(&g_settings.grass, val);
+        else if (!strcmp(key, "sand")) col_parse(&g_settings.sand, val);
+        else if (!strcmp(key, "screen_filter")) {
+            for (int i = 0; i < N_SCREEN_FILTERS; i++) if (!strcmp(val, k_screen_filter_keys[i])) g_settings.screen_filter = i;
+        }
+        else if (!strcmp(key, "enemy_colours")) {
+            for (int i = 0; i < N_ENEMY_COLOUR_MODES; i++) if (!strcmp(val, k_enemy_colour_keys[i])) g_settings.enemy_colours = i;
+        }
+        else bind_settings_load(key, val);  // bind_pad_* / bind_key_*: runtime/hle/bindings.c
+    }
+    fclose(f);
+    if (!tip_key) g_settings.menu_tip_seen = true;  // (a settings file from before the note: not a first launch)
+    if (!aspect_key) g_settings.aspect_asked = true;  // (likewise: the aspect ratio was chosen already)
+    if (!aniso_level_seen && g_settings.aniso16) g_settings.aniso_level = 16;
+    g_settings.aniso16 = g_settings.aniso_level >= 16;
+    if (g_settings.volume < 0) g_settings.volume = 0;
+    if (g_settings.volume > 2) g_settings.volume = 2;
+    if (!(g_settings.mouse_sens >= 0.1f && g_settings.mouse_sens <= 5)) g_settings.mouse_sens = 1.0f;
+    if (g_settings.rumble_strength < 25 || g_settings.rumble_strength > 100) g_settings.rumble_strength = 100;
+    // One-time recovery from 21-custom.1: its fullscreen/windowed transition could
+    // leave a borderless window. After this revision is saved, honor the user's choice.
+    if (!screen_mode_v2_seen) {
+        g_settings.screen_mode = SCREEN_WINDOWED;
+        LOG("[screen] migrated old display mode to Windowed (once)\n");
+    }
+    g_settings.fullscreen = g_settings.screen_mode != SCREEN_WINDOWED;
+    LOG("[settings] loaded %s, screen_mode=%s\n", SETTINGS_FILE,
+        g_settings.screen_mode == SCREEN_FULLSCREEN ? "fullscreen" :
+        g_settings.screen_mode == SCREEN_BORDERLESS ? "borderless" : "windowed");
+}
+
+void settings_save(void) {
+    // AUD01-019: written to larecomp.ini.tmp, then put in place in one step, so a crash or power loss mid-save
+    // leaves the old file instead of a cut-off one
+    char tmp[1200];
+    snprintf(tmp, sizeof tmp, "%s.tmp", SETTINGS_FILE);
+    FILE *f = fopen(tmp, "w");
+    if (!f) { LOG("[settings] cannot write %s\n", SETTINGS_FILE); return; }
+    fprintf(f, "# MP4ReCOMP settings (edited from the in-game menu: F1, Guide/Home, or Back+Start on a controller)\n");
+    fprintf(f, "aspect = %s\n", g_settings.aspect == ASPECT_ORIGINAL ? "original" : "unlocked");
+    fprintf(f, "fullscreen = %d\n", g_settings.screen_mode != SCREEN_WINDOWED);
+    fprintf(f, "screen_mode_revision = 2\n");
+    fprintf(f, "screen_mode = %s\n", g_settings.screen_mode == SCREEN_FULLSCREEN ? "fullscreen" :
+            g_settings.screen_mode == SCREEN_BORDERLESS ? "borderless" : "windowed");
+    fprintf(f, "window_resolution = %s\n", window_resolution_ini_name(g_settings.window_resolution));
+    fprintf(f, "volume = %.2f\n", g_settings.volume);
+    fprintf(f, "reverb = %d\n", g_settings.reverb);
+    fprintf(f, "movie_audio = %d\n", g_settings.movie_audio);
+    fprintf(f, "show_fps = %d\n", g_settings.show_fps);
+    fprintf(f, "auto_save_backup = %d\n", g_settings.auto_save_backup);
+    fprintf(f, "fps60 = %d\n", g_settings.fps60);
+    fprintf(f, "fps60_lock = %d\n", g_settings.fps60_lock);
+    fprintf(f, "aniso16 = %d\n", g_settings.aniso_level >= 16 ? 1 : 0);
+    fprintf(f, "aniso_level = %d\n", g_settings.aniso_level);
+    fprintf(f, "hdr = %d\n", g_settings.hdr);
+    fprintf(f, "hdr_peak_nits = %d\n", g_settings.hdr_peak);
+    fprintf(f, "hdr_paper_white_nits = %d\n", g_settings.hdr_paper);
+    fprintf(f, "present_mode = %s\n", g_settings.present_fifo ? "fifo" : "mailbox");
+    {
+        static const char *const names[GPU_COMPAT_N] = {"gpu_dynamic_vertex", "gpu_overlap", "gpu_straight_shaders", "gpu_xfb_mirror",
+            "gpu_robust_access", "gpu_texture_prefetch", "gpu_prepare_shaders", "gpu_pages_outside", "gpu_recorder"};
+        for (int i = 0; i < GPU_COMPAT_N; i++)
+            fprintf(f, "%s = %s\n", names[i], g_settings.gpu_compat[i] == GPU_ON ? "on" : g_settings.gpu_compat[i] == GPU_OFF ? "off" : "auto");
+    }
+    fprintf(f, "operation_mode = %s\n", g_settings.opmode == 2 ? "handheld" : g_settings.opmode == 1 ? "docked" : "auto");
+    fprintf(f, "dynamic_res = %s\n", g_settings.game_drs ? "game" : "off");
+    fprintf(f, "tex_hd = %d\n", g_settings.tex_hd);
+    fprintf(f, "tex_hd_cache_mb = %d\n", g_settings.tex_hd_cache_mb);
+    fprintf(f, "shadow_resolution = %d\n", g_settings.shadow_res);
+    fprintf(f, "shadow_sharpness = %d\n", g_settings.shadow_sharp);
+    fprintf(f, "ambient_occlusion = %d\n", g_settings.gtao);
+    fprintf(f, "ambient_occlusion_strength = %d\n", g_settings.gtao_strength);
+    fprintf(f, "indirect_light = %d\n", g_settings.ssgi);
+    fprintf(f, "indirect_light_strength = %d\n", g_settings.ssgi_strength);
+    fprintf(f, "water_reflections = %d\n", g_settings.water_ssr);
+    fprintf(f, "water_reflection_method = %d\n", g_settings.water_mode);
+    fprintf(f, "water_depth = %d\n", g_settings.water_depth);
+    fprintf(f, "water_caustics = %d\n", g_settings.water_caustics);
+    fprintf(f, "water_vivid = %d\n", g_settings.water_vivid);
+    fprintf(f, "tex_dump = %d\n", g_settings.tex_dump);
+    fprintf(f, "upscaler = %s\n", g_settings.upscaler_auto ? "auto" : g_settings.upscaler == UPSCALE_METALFX ? "metalfx" :
+                                   g_settings.upscaler == UPSCALE_FSR1 ? "fsr1" : "bilinear");
+    fprintf(f, "antialias = %s\n", g_settings.antialias == AA_SMAA ? "smaa" : "off");
+    fprintf(f, "sharpening = %s\n", sharpen_names[g_settings.sharpen >= 0 && g_settings.sharpen < SHARPEN_N ? g_settings.sharpen : 0]);
+    static const char *const mp4_taa_ini[MP4_TAA_COUNT] = {"native", "dlaa", "fsr2", "fsr3.1"};
+    int mu = g_settings.mp4_upscale >= 0 && g_settings.mp4_upscale < MP4_TAA_COUNT ? g_settings.mp4_upscale : MP4_TAA_NATIVE;
+    fprintf(f, "temporal_aa = game\n");
+    fprintf(f, "temporal_aa_render = 100\n");
+    fprintf(f, "mp4_upscale = %s\n", mp4_taa_ini[mu]);
+    fprintf(f, "mp4_fsr_sharpness = %d\n", g_settings.mp4_fsr_sharpness);
+    fprintf(f, "resolution = %s\n", g_settings.res_auto ? "auto" : res_name(g_settings.res_mode));
+    fprintf(f, "inv_keys = %d\n", g_settings.inv_keys);
+    fprintf(f, "dpad_move = %d\n", g_settings.dpad_move);
+    fprintf(f, "input_mode = %s\n", g_settings.input_mode == INPUT_MODE_KBM ? "kbm" : "controller");
+    if (g_settings.last_controller[0]) fprintf(f, "last_controller = %s\n", g_settings.last_controller);
+    static const char *const mouse_cam[] = {"off", "hold", "captured"};
+    fprintf(f, "mouse_camera = %s\nmouse_sens = %.2f\n", mouse_cam[g_settings.mouse_camera <= 2 ? g_settings.mouse_camera : 2],
+            g_settings.mouse_sens);
+    fprintf(f, "rumble = %d\n", g_settings.rumble);
+    fprintf(f, "rumble_strength = %d\n", g_settings.rumble_strength);
+    fprintf(f, "controller_light = %d\n", g_settings.controller_light);
+    fprintf(f, "background_input = %d\n", g_settings.bg_input);
+    fprintf(f, "rstick_snap = %d\n", g_settings.rstick_snap);
+    fprintf(f, "move_360 = %d\nblur_removal = %d\nhide_hero_icon = %d\n", g_settings.move_360, g_settings.blur_removal,
+            g_settings.hide_hero_icon);
+    static const char *const prompts[] = {"auto", "nintendo", "xbox", "playstation", "keyboard", "steamdeck"};
+    fprintf(f, "prompts = %s\n", prompts[g_settings.prompts <= 5 ? g_settings.prompts : 0]);
+    fprintf(f, "menu_confirm = %s\n", g_settings.menu_confirm == MENU_CONFIRM_CONTROLLER ? "controller" : "game");
+    fprintf(f, "mirror_mode = %d\n", g_settings.mirror_mode);
+    fprintf(f, "language = %s\n", g_language_codes[g_settings.language > LANG_AUTO && g_settings.language < N_LANGUAGES
+                                                     ? g_settings.language : LANG_AUTO]);
+    fprintf(f, "tracker = %d\n", g_settings.tracker);
+    if (g_settings.tracker_filters >= 0) fprintf(f, "tracker_filters = %d\n", g_settings.tracker_filters);
+    fprintf(f, "aspect_asked = %d\n", g_settings.aspect_asked);
+    fprintf(f, "menu_tip_seen = %d\n", g_settings.menu_tip_seen);
+    fprintf(f, "onedrive_kept = %d\n", g_settings.onedrive_kept);
+    static const char *const letters[] = {"off", "explored", "map"};
+    fprintf(f, "chaos_letters = %s\n", letters[g_settings.chaos_letters]);
+    fprintf(f, "cheat_hearts = %d\ncheat_ammo = %d\ncheat_rupees = %d\n", g_settings.cheat_hearts, g_settings.cheat_ammo,
+            g_settings.cheat_rupees);
+    fprintf(f, "cheat_hookshot = %d\n", g_settings.cheat_hookshot);
+    fprintf(f, "no_buff_drops = %d\n", g_settings.no_buff_drops);
+    fprintf(f, "diff_damage = %.2f\ndiff_ohko = %d\ndiff_hero = %d\n", g_settings.diff_damage, g_settings.diff_ohko,
+            g_settings.diff_hero);
+    fprintf(f, "walk_speed = %.2f\n", g_settings.walk_speed);
+    fprintf(f, "walk_speed_dungeons = %d\n", g_settings.walk_speed_dungeons);
+    fprintf(f, "timer_position = %s\n", g_settings.timer_pos == TIMER_POS_RIGHT ? "right" : "left");
+    fprintf(f, "timer = %d\nlivesplit = %d\nlivesplit_host = %s\n", g_settings.timer, g_settings.livesplit,
+            g_settings.livesplit_host);
+    static const struct { const char *key; const CosColour *c; } cols[] = {
+        {"tunic", &g_settings.tunic}, {"hearts", &g_settings.hearts}, {"hair", &g_settings.hair},
+        {"shield", &g_settings.shield}, {"skin", &g_settings.skin},
+        {"leaves", &g_settings.leaves}, {"grass", &g_settings.grass}, {"sand", &g_settings.sand}};
+    for (size_t i = 0; i < sizeof cols / sizeof *cols; i++) {
+        char v[16];
+        col_format(cols[i].c, v, sizeof v);
+        fprintf(f, "%s = %s\n", cols[i].key, v);
+    }
+    fprintf(f, "enemy_colours = %s\n", k_enemy_colour_keys[g_settings.enemy_colours]);
+    fprintf(f, "screen_filter = %s\n", k_screen_filter_keys[g_settings.screen_filter]);
+    bind_settings_save(f);
+    fprintf(f, "rando_seed = %s\n", g_settings.rando_seed);
+    if (g_settings.rando_options[0]) fprintf(f, "rando_options = %s\n", g_settings.rando_options);
+    static const char *const ui_lang[] = {"auto", "en", "pt"};
+    fprintf(f, "launcher_language = %s\n", ui_lang[g_settings.ui_lang <= UI_LANG_PT ? g_settings.ui_lang : 0]);
+    fprintf(f, "mods_order = %s\nmods_off = %s\n", g_settings.mods_order, g_settings.mods_off);
+    bool ok = !ferror(f);
+    if (fclose(f)) ok = false;
+#ifdef _WIN32
+    if (ok) ok = MoveFileExA(tmp, SETTINGS_FILE, MOVEFILE_REPLACE_EXISTING | MOVEFILE_WRITE_THROUGH) != 0;
+#else
+    if (ok) ok = rename(tmp, SETTINGS_FILE) == 0;
+#endif
+    if (!ok) {
+        LOG("[settings] cannot write %s (the old file is kept)\n", SETTINGS_FILE);
+        remove(tmp);
+    }
+}
+
+#ifdef _WIN32
+__declspec(dllimport) unsigned short __stdcall GetUserDefaultUILanguage(void);
+#elif defined(__APPLE__)
+#include <CoreFoundation/CoreFoundation.h>
+#endif
+// the system's display language is Portuguese (asked once)
+static bool system_is_portuguese(void) {
+    static int pt = -1;
+    if (pt >= 0) return pt;
+#ifdef _WIN32
+    pt = (GetUserDefaultUILanguage() & 0x3ff) == 0x16;  // (LANG_PORTUGUESE, any region)
+#elif defined(__APPLE__)
+    pt = 0;
+    CFArrayRef langs = CFLocaleCopyPreferredLanguages();
+    if (langs && CFArrayGetCount(langs) > 0) {
+        char b[16] = "";
+        CFStringGetCString((CFStringRef)CFArrayGetValueAtIndex(langs, 0), b, sizeof b, kCFStringEncodingUTF8);
+        pt = !strncmp(b, "pt", 2);
+    }
+    if (langs) CFRelease(langs);
+#else
+    pt = 0;
+    const char *const vars[] = {"LANGUAGE", "LC_ALL", "LC_MESSAGES", "LANG"};
+    for (int i = 0; i < 4; i++) {
+        const char *e = getenv(vars[i]);
+        if (e && *e) { pt = !strncmp(e, "pt", 2); break; }
+    }
+#endif
+    return pt;
+}
+
+// MP4-UI-01: English only. The fork's Portuguese lines stay in the code (TR / UI_TR) but are never shown: the MP4 text
+// is English only, so a Portuguese UI would be half translated. (Was: ui_lang PT, or auto on a Portuguese system.)
+bool settings_ui_portuguese(void) {
+    (void)system_is_portuguese;
+    return false;
+}
+
+bool settings_list_has(const char *list, const char *name) {
+    size_t n = strlen(name);
+    for (const char *p = list; p && *p;) {
+        const char *bar = strchr(p, '|');
+        size_t k = bar ? (size_t)(bar - p) : strlen(p);
+        if (k == n && !strncmp(p, name, n)) return true;
+        p = bar ? bar + 1 : NULL;
+    }
+    return false;
+}
+
+/// True on a Steam Deck (DMI vendor "Valve"): "Auto" button icons then use the Deck's own names (L1 R1 L2 R2 L3 R3).
+int settings_on_steam_deck(void) {
+    static int deck = -1;
+    if (deck < 0) {
+        char v[32] = "";
+        FILE *f = fopen("/sys/class/dmi/id/sys_vendor", "r");
+        if (f) { if (!fgets(v, sizeof v, f)) v[0] = 0; fclose(f); }
+        deck = !strncmp(v, "Valve", 5);
+    }
+    return deck;
+}

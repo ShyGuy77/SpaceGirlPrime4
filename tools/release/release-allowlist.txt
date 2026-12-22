@@ -1,0 +1,861 @@
+# Every file of the release: SHA-256, path, license (tools/mp4inspect/mp4_make_release.py)
+ad09b05dc8bc678c9daf7c4c5f7ef1f55e5726127f4330b2e98e40b9dffcb860  Baloo2-OFL.txt	OFL-1.1
+d12984e4dddf94b94cd39167d79a49cb9a0e19a207666c752562cb482e6c55a3  Baloo2-SemiBold.ttf	OFL-1.1
+94b702340aad4338a752ac7cad33550041eab2c7cb731ca3dff98e830309217f  CHANGELOG.txt	MIT
+7a083b136e64d064794c3419751e5c7dd10d2f64c108fe5ba161eae5e5958a93  DejaVu-LICENSE.txt	DejaVu
+e6476c1b80502924294eed40894c5b18e06c181444ca953e5334262df9c27724  DejaVuSans-Bold.ttf	DejaVu
+7da195a74c55bef988d0d48f9508bd5d849425c1770dba5d7bfc6ce9ed848954  DejaVuSans.ttf	DejaVu
+36c27d1c5a90430d7a788e07c22f35c0aa21e35829b7ae2ce6db27124046401f  Exo2-Bold.ttf	OFL-1.1
+2dd9e0021eb22248531262dd58d95412d506f1c78c0628ecb89e42c95410cfcf  Exo2-OFL.txt	OFL-1.1
+2a115d5917c52ce83e5f5e5c8139b19038d70d7386d2f454178b4c6d2694b4c0  Exo2-Regular.ttf	OFL-1.1
+59d53ded68b96562ce820623ec3484df905f9820782b288e49e1637badfc7633  Exo2-SemiBold.ttf	OFL-1.1
+6f7315fac5f4264c8a7181df847694e388e3b0b0731af342fa34d25a3ce7622d  INSTALL.txt	MIT
+002c9977454c91562418434506600263d61a0b74aa41d95fcbce8883e28d548e  KNOWN-LIMITATIONS.txt	MIT
+cb1715127c9acf3fe61244563598b2860a4a0668b1d02cf394159ce2a9a41261  LICENSE.txt	MIT
+0c0fe540ba54db37525d9a46c599bbbf7de43e029e0dfee646614a06fb18cdbd  README.txt	MIT
+d6f13e90da9edc5bc4c1c99cd7eb8c1a312e81baf7eb3ec14b5de81e7154a03c  ROLLBACK.cmd	MIT
+7c856cc78c474d4b6463502ecfcfdf2b5f331c6aab14309fcca374a73009305a  SDL3.dll	Zlib
+007f5ffd77d5b3f3072e625de788dc6c45989d93c22f46c36aac6732a354527d  SOURCES.md	MIT
+4ac08e8239254348a40e672d859c4997c6a353936ea903c5331f84c565a83999  ScienceGothic-Bold.ttf	OFL-1.1
+9a6cfbf8af2d4be8c6f728d6ccc7c106eec32b02a0eb4668197f108094fd2487  ScienceGothic-Medium.ttf	OFL-1.1
+2aa2abe88981a70d782f56560e7fb54f3662a406f8739813522d3f3e6d80ff51  ScienceGothic-OFL.txt	OFL-1.1
+40c9a11fefd1488fb6152fa462466268d1a4c67f07cfc2b4c38ed1a85737f4c0  THIRD_PARTY_NOTICES.md	MIT
+38a56a01fb3565c0757d9f5c1e4e69de4b65e5f2e5769b323b200dc1f142bab9  amd_fidelityfx_loader_vk.dll	AMD-FidelityFX-SDK
+4a7e895af6e0b615d40a84d59eb8c2b1054ad91cdd0c739567940270d51bdab7  amd_fidelityfx_upscaler_vk.dll	AMD-FidelityFX-SDK
+0ecf8f812febe93f277f1685d6326fdbd6681f028403a5f6c6e51ea3e6df2329  avcodec-63.dll	LGPL-2.1
+280a7ea0331d7a35abdf875dd38f791a2707c77a045638370bac488a4d8de536  avformat-63.dll	LGPL-2.1
+dc947b588351e7de0e63383ea9e248413d1d87261a59b4367a1e0541b7f71077  avutil-61.dll	LGPL-2.1
+b2372b5f13c329e83f243683411df93b8f7744c3f79be8f18d6c79ef838d5bcc  launcher-art/animation/morphball-prototype-crop.png	MP4ReCOMP launcher art
+9d34b1233d6e116c2f11e8aea9032f5e46d0a6160500eb721ef792acec448efb  launcher-art/animation/morphball-prototype-disc.png	MP4ReCOMP launcher art
+514e23879c461a98d68364470b9b83c6b345dec7a476dccd52fd076d66cfa74c  launcher-art/hero.jpg	MP4ReCOMP launcher art
+af560fba6e3958f2f05027db33c6409927e0c9ea0c8447812923408e63baac3a  launcher-art/icons/helmet-128.png	MP4ReCOMP launcher art
+2e065d5b7692db989c22dabddfe52372a87b95bd8a554bc407e3975046f7e524  launcher-art/icons/helmet-256.png	MP4ReCOMP launcher art
+8b3dce40c206f31d4f3505df874c8dd78f756173427e68e6590789c60c668ad5  launcher-art/icons/helmet-transparent.png	MP4ReCOMP launcher art
+44e18baf99a03b549580c1fe6b8f4a5b2af90414f0a492d7a2985287f3384947  launcher-art/space.jpg	MP4ReCOMP launcher art
+791ebf66e99c7c1b4ed3666468cec45a0172b4c8942ac6c84c3e9cab3e1b5270  libgcc_s_seh-1.dll	GPL-3.0-with-GCC-exception
+94ec68fb8d342b6c91b6b48a8d95092819cdcd006a7166e0b68062f946afd08a  libiconv-2.dll	LGPL-2.1
+331df8a45983735b823c893a9b872c3414af6eadca9fa189d0b6dfe97960b3cf  libshaderc_shared.dll	Apache-2.0
+4e4822dc4aaa99383f581dae7ab9464ae89346c5ca742f7efbcdebe20b0fe7b5  libstdc++-6.dll	GPL-3.0-with-GCC-exception
+ee4f503512b09d7e2668518c41d6c176755a354523ae15aa4d36220c9cb31791  libwinpthread-1.dll	MIT
+32357259b965d6a8001e9e508ba60eda6034027c5923a7d226ffbaff813c2bfb  licenses/AMD-FidelityFX-SDK.md	license-text
+c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4  licenses/Apache-2.0.txt	license-text
+246041b6ecf9bc32d718a62c57877c78b5eb397b6467e74ed7ae2626ab189c30  licenses/FFmpeg-LGPL-2.1.txt	license-text
+2e1d16c72fd74e12063776371da757322f8b77589386532f4fd8634bde7de1af  licenses/FFmpeg-LICENSE.md	license-text
+db089274ce766da70f5b7d791029c3486f9f9e27c8c79c652689603d3192e802  licenses/FSR1.txt	license-text
+6a12d0fdb5410839473f80b5395cf9493e8c007f76faed9f3fa41ab2f273803e  licenses/FSR2.txt	license-text
+9d6b43ce4d8de0c878bf16b54d8e7a10d9bd42b75178153e3af6a815bdc90f74  licenses/GCC-Runtime-Library-Exception.txt	license-text
+8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903  licenses/GPL-3.0.txt	license-text
+1db8da07b436c68833c0673ffee3d9fcb2526047f3820b81661865dfedc79a1f  licenses/MinGW-w64-runtime.txt	license-text
+f2145a2dec315ceee3821ae6916eefc7401ea33e4f6336a8a2934f304c7d5d51  licenses/PrimeRecomp.txt	license-text
+3e34a7cf70adef2b404c29c769cd1b3ae2a95aeca44cef278861fddc7325426d  licenses/Ryujinx.txt	license-text
+1c040b8271b37e5076359f8fd54240e371114112924d2df81ef87c7d6a1dfdfd  licenses/SDL3.txt	license-text
+6088dabb2126729ddb2355b179ce0598e7c246406677b30395f22220695d69fe  licenses/SMAA.txt	license-text
+cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30  licenses/SPIRV-Tools.txt	license-text
+6f04ae8364d0079a192b14635f4b1da294ce18724c034c39a6a41d1b09df6100  licenses/Unicorn-GPL-2.0.txt	license-text
+b7993225104d90ddd8024fd838faf300bea5e83d91203eab98e29512acebd69c  licenses/Unicorn-LGPL-2.0.txt	license-text
+d245807f90032872d1438d741ed21e2490e1175dc8aa3afa5ddb6c8e529b58e5  licenses/Unicorn-glib.txt	license-text
+95ad366d23fadf701d355bc45fb8b82ae2d700239471d35d41286ac3b08ff903  licenses/Vulkan-Headers.txt	license-text
+52df2c03d6cfc9ffec13c9d3626c530fc9ce0cbe41d5ea3d10cd46edeb1aeb38  licenses/VulkanMemoryAllocator.txt	license-text
+a6d7f9ab93ddf633dd9542fe8cb19428819065245b3cccead7470fe13b1cef8a  licenses/XeGTAO.txt	license-text
+58a78218b027f4849d115c7e78dcdc483964271c6db1422cc0a0c8ee277002dc  licenses/ffx-api.txt	license-text
+77b7e52bc5fb13d0aefcb9b046138a13334a212a3568c654a7da0776ddd9aeb0  licenses/frame-timing.txt	license-text
+17e70c676e1521ff3e4686f04a2053d93a7e28a33be8de7ec37ab0ff72feb677  licenses/glslang.txt	license-text
+c80c5789748d955c4a650562baa0d750494e2c7128c2ca66aaebe2e3c4e198bf  licenses/imgui.txt	license-text
+20e50fe7aae3e56378ebf0417d9de904f55a0e61e4df315333e632a4d3555d95  licenses/libiconv-LGPL-2.1.txt	license-text
+02513c7c7041500985a4478ba8d23f90dc861ed19a42b6d1b5200d1e808d4024  licenses/stb_image.txt	license-text
+63263614cdd29f2f93cba85e992f041b31f9fc7b4033692f31269489a8a1b177  licenses/winpthreads.txt	license-text
+046317843a334d53ee4ebe615afe6f0d42a1c0d80220183864e63c331f8b435d  mp4recomp.exe	MIT
+06122e6eaa9cfddecd18fa467a6cdc6cfb6a82ad8d80444e394358be6ec08372  prepare/src/build/mp4-id1/mp4recomp.dll.a	MIT
+50c3d2e92895ab69f661df8b1a28b417c51d787b8b6cc691a85326701481aeb3  prepare/src/runtime/cpu.h	MIT
+f82f1d1207bf0fa2617f320039a22b6ce9f7d137e6afb7d59bd1bc410bdae670  prepare/src/runtime/game_addresses/patches_v1_0_0.h	MIT
+d21b142f6d2387d646fde21da8655f7a6e407bed9c9567e6fa74f6055891df68  prepare/src/runtime/game_addresses/patches_v1_0_1.h	MIT
+2213423c39af0581b94cf0491f14c3988ec028115f96e31320853fe87a5453a8  prepare/src/runtime/game_addresses/versions.h	MIT
+ec244e1188b173285bd8a6bd6ca2497f053c6d2b8ea8ecbec482eb41d8b0129b  prepare/src/runtime/gamelib.h	MIT
+ae91db4a8a1b60bdb9482d0725af6c396ea42e80aa1f4dc7a9906ecd622f97bc  prepare/src/runtime/hle/hle_symbols.txt	MIT
+3b5367b6f55d825b4e9c9fb59b11970ec2e020803c50f5a97ba1f6f7843c6e24  prepare/src/runtime/nvn/mp4_ngx.h	MIT
+79a1e9fca223ca6ebf8507cb7b3741294a4ec9f18b2d97a9424006a0beb18382  prepare/src/runtime/nvn/ngx/mp4_ngx.cpp	MIT
+13fc5ff9bcfe15dd996cceecd0f189daeb486c0c3bad2ab5da4dc5fc2372398a  prepare/src/runtime/nvn/ngx/mp4_ngx_bridge.def	MIT
+d595830f979cbc818a5c097a88780537fc6e6c463bd63e7fd39e0431a78d3cf3  prepare/src/runtime/nvn/ngx/msvc_rt_shim.cpp	MIT
+817e61ea10bac2bcc9f801aa2473c07dab68b9c605df20433cd2593618ef8cd2  prepare/src/runtime/nvn/ngx/retention.h	MIT
+ace0b467ac4345006b0e26ca5572628af9f1fac19201057f0f473ef4deb371db  prepare/src/runtime/simd.h	MIT
+6282bb94403b9c3f72e9feaead600ed9d908f981d4e7664a35f3a0932d4374eb  prepare/src/runtime/simd_fp.h	MIT
+c75c1d324b97d247aef0008024bc7f3adb98c741ab7f66c882ec38fdacc7ee33  prepare/src/third_party/vulkan-headers/vk_video/vulkan_video_codec_av1std.h	Apache-2.0
+7e3a1ce177c12546d410f3179ce1b81f2da7a8eba4f525b29cd563ab4099c0e5  prepare/src/third_party/vulkan-headers/vk_video/vulkan_video_codec_av1std_decode.h	Apache-2.0
+8d166b4543260a38347860443b1a59c7a5e86cdb0d0facaf4c704f667de030e3  prepare/src/third_party/vulkan-headers/vk_video/vulkan_video_codec_av1std_encode.h	Apache-2.0
+fded484cef9f90fbbd089e0647268f36e5f4292179fbc5428a2c9e8d7709bbe9  prepare/src/third_party/vulkan-headers/vk_video/vulkan_video_codec_h264std.h	Apache-2.0
+37b970c3d80536ad1ac074cfe19b58ee03c3075378e02179e1dc5e4351266821  prepare/src/third_party/vulkan-headers/vk_video/vulkan_video_codec_h264std_decode.h	Apache-2.0
+227e092b53c4e7ca1a948ed021704511c1ed16040cd6188ff6703e5ae66db64d  prepare/src/third_party/vulkan-headers/vk_video/vulkan_video_codec_h264std_encode.h	Apache-2.0
+0b81f8986ada015ef2e127449eff9d9634899bb59a0a9277a4054e9ec4416c12  prepare/src/third_party/vulkan-headers/vk_video/vulkan_video_codec_h265std.h	Apache-2.0
+879a0dd370a1b1ad184638906c52bdfe7d80d639fbc5a5baa8b02d7c5b60b147  prepare/src/third_party/vulkan-headers/vk_video/vulkan_video_codec_h265std_decode.h	Apache-2.0
+abb3e72af22e4e0a3dbe5dff7be1b275949388809fb3987830341e8f495ea1c7  prepare/src/third_party/vulkan-headers/vk_video/vulkan_video_codec_h265std_encode.h	Apache-2.0
+0a47125865376a3fe7014b69ff6db9d04e30ebf8c4d15664f1d894649ad5c09d  prepare/src/third_party/vulkan-headers/vk_video/vulkan_video_codec_vp9std.h	Apache-2.0
+1ceb1a8d0e3370e508cf688a6e57dc314cd82186b60f3cef420ea4b1b483865d  prepare/src/third_party/vulkan-headers/vk_video/vulkan_video_codec_vp9std_decode.h	Apache-2.0
+d2e7caa396c521d03d491a269572b1d31b925b5127d22fda14199951ebae89f8  prepare/src/third_party/vulkan-headers/vk_video/vulkan_video_codecs_common.h	Apache-2.0
+a2cd9085c66776845d2524c3b0e73ccf4827ba046aa6f676c4b8ddbed47d6552  prepare/src/third_party/vulkan-headers/vulkan/vk_platform.h	Apache-2.0
+096f50152d0b298d8df84a561a37d8190c8a60af34dff0e2cc8328b24491a640  prepare/src/third_party/vulkan-headers/vulkan/vulkan.h	Apache-2.0
+2f64fd6c7c3f342b0e44f039f1c359b7f0e6cfcb71a7dca1cc5156282faa3b51  prepare/src/third_party/vulkan-headers/vulkan/vulkan_core.h	Apache-2.0
+6839cbaee754a6c58669c58b77fb0ab543ac2be70ecf0ca32c9adf8f0e6b4283  prepare/src/tools/analyze.py	MIT
+ae7b74b2bae4e0990b096606e14ac2c0244448ee3b439e7b110e50eb8344db59  prepare/src/tools/flagfuse.py	MIT
+9e2cdee4e639797244cf643e7ecf18307985500817485e9cef32fc43e39d732e  prepare/src/tools/game_addresses.py	MIT
+1939fc293a56cbc64ce36041d99c763bb362b235af0368d5ebff98f74c82cf7c  prepare/src/tools/gamelib_entry.c	MIT
+75b4dff219dc106d3b1a0deeff296a5fbcc7655ee233e609832f15aaebb5368d  prepare/src/tools/gen.py	MIT
+0b95871761d1ff3cb404387a9fcf425a07f1e8d08805e5f90d95c5a865c4e13f  prepare/src/tools/lifter.py	MIT
+d92451137fded42c7836d176e92cfc300dc9f9980a46010c654af5e9968771c5  prepare/src/tools/mp4_timing_patches.py	MIT
+1c22b0d1f4ad1c1327cc64c9b50aa977319601dc4bb37c91f909d9cc9e91ff81  prepare/src/tools/mp4inspect/build_registry.json	MIT
+7d1efb5f191bf7a22d0e249efb5948fb9a4da4d1d5e1dfb1f334b03dfca10c8e  prepare/src/tools/mp4inspect/mp4_bundle.py	MIT
+d7367cef3ad005b22efcbf3d8973e7082cdb5ee960932e1324d66bc8742df1be  prepare/src/tools/mp4inspect/mp4_container.py	MIT
+c1a0d95b12e231eb8799461c05cac603cf991a02d77039924cb9bcec3fcf80e7  prepare/src/tools/mp4inspect/mp4_dlaa_module.py	MIT
+a4c68848109f7673a660d9e3fb64577bf8210630e332c8a915f71b9b0139fd2c  prepare/src/tools/mp4inspect/mp4_full_lift.py	MIT
+2f9446ae266e6655535ca469135a09656b5e9edd648e986a3378704eb329429e  prepare/src/tools/mp4inspect/mp4_host.py	MIT
+c97250690f1a8046bc15f3fcc910eb379b26680baaed5aaddf4bee5708ad779d  prepare/src/tools/mp4inspect/mp4_init_start.py	MIT
+20a8537edbaaa12a1853d82fea85960328f84b10a5d9e4f4535b48bbb12fcb08  prepare/src/tools/mp4inspect/mp4_launcher_pipeline.py	MIT
+35a514489595b674ff64163e3938c105722ffb98b013486a3f3c137171aca7e7  prepare/src/tools/mp4inspect/mp4_lift_probe.py	MIT
+46150047bdfc61f74fcb7469f4c24454298537383a33920d63d048d54cd94b3c  prepare/src/tools/mp4inspect/mp4_native_abi.py	MIT
+31e1ce8ef73f6e145377edad060f739fb112fc64bad3099bfec2d299402d3b49  prepare/src/tools/mp4inspect/mp4_native_compile.py	MIT
+1a9301c4d1c368635f5e6d882db61aac3c89d48f62f4f85fd53990ec5ddf87a7  prepare/src/tools/mp4inspect/mp4_native_opt.py	MIT
+b0b26a068a92dc064e14aa59e051647ec00697d36458c153069b1384d0904d20  prepare/src/tools/mp4inspect/mp4_preflight.py	MIT
+30aabd37a6226e7c286e362a62bb878b7d9131346edac46d7659afcdc15384d8  prepare/src/tools/mp4inspect/mp4_prepare.py	MIT
+21b45b82870176c7649b2e215198bb31cdcf02e8dbfa6e7f414a5e3b2bdaf8c3  prepare/src/tools/mp4inspect/mp4_runtime_probe.py	MIT
+0f1a0063f3176c319e8dbcc73ccfca00a4f9c8cf9fd728d6499e09bcf53a7758  prepare/src/tools/mp4inspect/mp4_standalone.py	MIT
+f4f08b73ec57721cfd32580d7b30a390fdddabfb1f4e9b4304298c0f8c0791f3  prepare/src/tools/mp4inspect/mp4_startup_failure.py	MIT
+6c0e075860b4205610059beba0c2d0611f45266cd32182c04964a89bcde027f0  prepare/src/tools/mp4inspect/mp4_update.py	MIT
+d3c8da879cf2709b1588efca15bfc9f1336c99b4ca49d03afbf87ff09cd67e19  prepare/src/tools/mp4inspect/nso_report.py	MIT
+2f578d99625acdcac4ddc02dcac844eb1189b39aed9775c2fc65b9b414b3f2c9  prepare/src/tools/nso.py	MIT
+bbb0dd981827b97128483a3554c869cd735bc8d6a5ce67ff853945e348a91dbd  prepare/src/tools/passes.py	MIT
+27a2f371ea1b158f350c27801ece6a254cc1967dfb6c359b592dd3ebab493c7c  prepare/src/tools/regpromote.py	MIT
+1db85aaa51e1bd95281744e53c8199e7f745044f735124aef567ec00da28fbeb  prepare/src/tools/simd_c.py	MIT
+f03943919da4682c190dd12495e53536a623856725bea0ae4586491de4460285  swscale-10.dll	LGPL-2.1
+dd5eb818f3aab21aa849b489f8d6236b632dbc4c22d7ce3b9f1ec875fb252b6a  tools/emergency-rollback.ps1	MIT
+8d85c1057d742e597985c7d4e6320b015a9139385cff4cbae06ffc0ebe89afee  tools/llvm/LICENSE.TXT	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+a4cbc13de7573d93b71678986e49252aaf70708170d18e88fee72ac1654da6b5  tools/llvm/bin/clang-23.exe	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+40c541726fcbe8ebb78f54f13c0a5303b82ce20d0b192ab18a6034444ef852ed  tools/llvm/bin/clang.exe	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+73c5c9d58756c7c7a1673c5f4280f1226fafc4bbecf8e3503095e4f195e8b38e  tools/llvm/bin/ld.lld.exe	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+0d45b741eb009db0d478f3f841de6c43db01f3a3b0cecd1f08091ceccc6961ad  tools/llvm/bin/libLLVM-23.dll	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+fc83b65b85a968cb94d0286ded745684281cac76b3974bfe305fa06fcd1508c1  tools/llvm/bin/libc++.dll	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+e1e539423f9d29467aa3b163e3381b221165262f60686a9352e031e228d30f05  tools/llvm/bin/libclang-cpp.dll	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+5ae61366d91c00382d6062f50c341f727fb7ca910fd1c72c3cc1d8423db15fb5  tools/llvm/bin/libunwind.dll	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+0924577cab6fd9256fdd640f0ff5a7382446e968f2401a3df648d3bf4012bde6  tools/llvm/bin/mingw32-common.cfg	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+40c541726fcbe8ebb78f54f13c0a5303b82ce20d0b192ab18a6034444ef852ed  tools/llvm/bin/x86_64-w64-mingw32-clang++.exe	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+ee12d9ca9abf3df1bd9312af1175c1751ca23dcbc2c67c70a326ff5679d439f5  tools/llvm/bin/x86_64-w64-windows-gnu.cfg	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+1aa574a3b5850596167ea9e539564dd5f2030fec0c32f3deea16f51411fab43a  tools/llvm/include/_mingw.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+4ff063439efef0ebca1da404adac6b98cb9b6b33d0bdf263e6168b48a96a4e48  tools/llvm/include/_mingw_locale.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+7100cb63deaf477f64b737f288fca0f9e1f1e60752cccfc44ceffce35414186f  tools/llvm/include/_mingw_mac.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+4263ed6ddb33bbca0e18474e95fa8c2bed34f7ddfe89f4e204ae060a7fcb7d51  tools/llvm/include/_mingw_off_t.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+21dbde44cf00956928676187b622c4b2d88ad138900ad6ca2d17418ae0905547  tools/llvm/include/_mingw_process.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+3663cc841853b4350b9bfcbb5a43eed888ea8fc6dcb0225ef70cb5b19b5cd781  tools/llvm/include/_mingw_unicode.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+fb720b530fca8c93c93b811044d839ece0133a68385a829af5d8b5cc94556a52  tools/llvm/include/apiset.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+37bbaef870580cf29b2cf0ba31da991f72a085f2eb7ddbaf675797d182e8a02f  tools/llvm/include/apisetcconv.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+341b505efad56af8faf1d124b68f2e74470d2ec80a82c30cdfb3735b8377ad45  tools/llvm/include/basetsd.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+4e2f459b4badfcfc8a92b8896e7c59ffff89cfa4f1f086879179c82c7ada7ea5  tools/llvm/include/bemapiset.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+f1b1eeb89af15428df287abaca0932052cb0609e713db93ce298a48525d89f45  tools/llvm/include/c++/v1/__algorithm/comp.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+28e248bee0ac242eb3f18b33456d027c09eafd2812db2c13be700663e9f502b5  tools/llvm/include/c++/v1/__algorithm/comp_ref_type.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+50206fb1b27987f41a893f271f22ba6aa63411a57b3e63c3ecd3f66851ffdf5f  tools/llvm/include/c++/v1/__algorithm/copy.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+dfe2822582789a850b20063373c0c02da4759e8e2c6c9e23f2f3500d9cae81bd  tools/llvm/include/c++/v1/__algorithm/copy_backward.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+2ae19f5b44ce1d3a4f4861eae4af47823d2247b697eee3a8a8b2f69aadd559f9  tools/llvm/include/c++/v1/__algorithm/copy_move_common.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+98aa9730fb9ff9c642daa9f5557fbad2e00e90091815cb327e754a2880258ab1  tools/llvm/include/c++/v1/__algorithm/copy_n.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+c31318cb66c70f6f1e98208c4d102528ff94ed9be99ec52676e7d3fcb1613130  tools/llvm/include/c++/v1/__algorithm/equal.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+698bec8ab7146a742c9ce81e9fcca01186f64f727b35a1d5797157eabf207b77  tools/llvm/include/c++/v1/__algorithm/fill_n.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+902de5a2926a9a1bd3a1262d427a1ad4be950bedd4b30b4f708189bf74d8dce1  tools/llvm/include/c++/v1/__algorithm/find.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+7fd074fc69601d6c377726899e5455a53ef43ab2a0a369c0e6059c4c6e696820  tools/llvm/include/c++/v1/__algorithm/find_end.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+9a37a73044111bc088202731d52a252f872f0dc668e5e73afb4094736f1320b4  tools/llvm/include/c++/v1/__algorithm/find_first_of.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+0ff9a09e0fbbc0443ed7a7adfe6ed1ce5b523a0fcae6e9461013742e6145b10e  tools/llvm/include/c++/v1/__algorithm/find_if.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+7bf19eb190152877052118b3b3c61d0edfeac1aeb386d664315e464b5b7d9549  tools/llvm/include/c++/v1/__algorithm/find_segment_if.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+86394c14f7d88a93272fdf721ae18697c2f0bf1292a2256ac1cd9e181735a8e8  tools/llvm/include/c++/v1/__algorithm/for_each_n_segment.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+588dee28833838517965beb72826d9d3deff238a191eafce4f5da6ac785a23ce  tools/llvm/include/c++/v1/__algorithm/for_each_segment.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+eb970891f585bcad5ec11853ab73384883c5f114e12f2280cd67c1c5fada94ef  tools/llvm/include/c++/v1/__algorithm/in_out_result.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+e3c5d079bb836c67b9b1042fba2d63e3690a945fc823189722f4f51634df2a76  tools/llvm/include/c++/v1/__algorithm/iter_swap.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+011aa62b76ae0de7acf079a9c5085a86eb4711c72817300996c5213da651de46  tools/llvm/include/c++/v1/__algorithm/iterator_operations.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+04614f962d7c6586e1cf2eea324a13607db54fec3b9e19e6a767b1fb660eec12  tools/llvm/include/c++/v1/__algorithm/lexicographical_compare.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+4009b0761f5f585f4c5f69dab7b39313d2d81113ffaff4261ec1f4cd7232729a  tools/llvm/include/c++/v1/__algorithm/lexicographical_compare_three_way.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+729c30a992827fa98b64632dd800481f8a0b2afcddd1eb9d7e8be062e7f6a5e7  tools/llvm/include/c++/v1/__algorithm/max.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+b5e24ecead2d4ec2f42cf6fb8a2d16efe7881ab8e10607bfd973986dfb4092dd  tools/llvm/include/c++/v1/__algorithm/max_element.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+be17c3bb1b83c587bf46f58f28e0361ad6ffef008960eb774064e20f2b36a437  tools/llvm/include/c++/v1/__algorithm/min.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+7adee13a09b4c17d36092831b9e6667e82b395512de93f0c886d3e5327bd1c9c  tools/llvm/include/c++/v1/__algorithm/min_element.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+e51b2f94e8d17b635f4112de65ed0c9b6f7224017388514fbbe8793d2ea700af  tools/llvm/include/c++/v1/__algorithm/mismatch.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+d2ad060ad1748d0b8b40e308a835e444c08783ba36e918979a23322aaddd2212  tools/llvm/include/c++/v1/__algorithm/move.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+1ac47cf374120bf0d84b32a58c85acead669f01806a84efc0a05c1c8404fdefe  tools/llvm/include/c++/v1/__algorithm/move_backward.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+07b4bfd79ae9347e57b661c4ad6dc99e710e8adcd7fd54cbe03fbfc7ffa76460  tools/llvm/include/c++/v1/__algorithm/ranges_iterator_concept.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+bb08140611835431e496b43b445ae1237cc36680472b3c795b569c81dfad8961  tools/llvm/include/c++/v1/__algorithm/remove.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+5ecae42dd7c274fc1e2dcadd01f93680c2b7b980919e522474f2fbc5a5100606  tools/llvm/include/c++/v1/__algorithm/remove_if.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+076813e1356f491c42d880f4f3cdc128e50d6e82207d11bd528cf15792578b9d  tools/llvm/include/c++/v1/__algorithm/rotate.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+043703d4da5930df221f4ae092d62c708d38a0439717a7ddf7f45d344fe1c69b  tools/llvm/include/c++/v1/__algorithm/simd_utils.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+dbce55c0e90161a83e33271e680195362d1ea5bdae53d1675916187b0a6f8cd3  tools/llvm/include/c++/v1/__algorithm/specialized_algorithms.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+5ac525f9673f05948206452f2e305905ba5f88e6dbe4385d283d4a0c4b6a9e2b  tools/llvm/include/c++/v1/__algorithm/swap_ranges.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+ac72f8eefc564b82ec980b5ea8c6eeedd607e42144280adc847946bed0934538  tools/llvm/include/c++/v1/__algorithm/three_way_comp_ref_type.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+bdc276c3876354c6985280827fa5e0d86ade4b32d2975487f095fe949955b93a  tools/llvm/include/c++/v1/__algorithm/unwrap_iter.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+6141d824861473a70d2a57eb81cf8cf2e0d76f298f8681eabe5f8fcbd386dfbe  tools/llvm/include/c++/v1/__algorithm/unwrap_range.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+06062afe8d5564d68f22d6f0384f95cd7a9d21e00e6e9120962059a004877342  tools/llvm/include/c++/v1/__assert	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+f898f23fcba22ccc511c7e7c8675abc08cb63f4fdc4c79cadb45a13d8c349129  tools/llvm/include/c++/v1/__assertion_handler	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+9ba79575ec2f5785c1097c217d05a407f5808e2a3dfeecc9c2f56ab3491b9a76  tools/llvm/include/c++/v1/__bit/bit_cast.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+ccc629e2f7c49d71c38e8872ebfd3280b436fbc2e5d45bf89e7130368c11557b  tools/llvm/include/c++/v1/__bit/countl.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+b5fc2a3df4a55ba907a13afe8036bf150571fb1ed115a32d1b0c8e8a996d8af0  tools/llvm/include/c++/v1/__bit/countr.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+585527cd8118a3f0bdc7ae33e89b39220054cbc3cbfe537d8b261fe0655c92af  tools/llvm/include/c++/v1/__bit/invert_if.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+d8c4bb2c7981d2df0707adca5b612cfcdfeed09380bb47a06c44d962ae40800d  tools/llvm/include/c++/v1/__bit_reference	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+7a67cc3b82ffa1e69a0a128d7443c58252c970a755d6ee3ffc2b4160d0ca4e97  tools/llvm/include/c++/v1/__compare/common_comparison_category.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+a97f1b9240111d4912a08d998dd97042b925e1ba4943e3f759a1c90c165637e1  tools/llvm/include/c++/v1/__compare/compare_three_way.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+034572fa962e55224c952d64d0eee2cfb0ab0809bd3fac01508d007dd6f0ce1b  tools/llvm/include/c++/v1/__compare/compare_three_way_result.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+db8efc8ff97e192b82bf7a0b2f3017be6bcc4aa51a126cc28328fcc1e5a0e0b7  tools/llvm/include/c++/v1/__compare/ordering.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+d10eddd38d32b35a848fb5c807be8c54afad6339b1f946fb110a309a59baee65  tools/llvm/include/c++/v1/__compare/synth_three_way.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+623a305319965625ae01156cdb78065d5547019b156154da97108826732a97f9  tools/llvm/include/c++/v1/__compare/three_way_comparable.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+f8b8e487ecd25050a4f7dc8e226641c0c0974151279786e8105c88978cd28d27  tools/llvm/include/c++/v1/__concepts/arithmetic.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+3aa0a51d15797fb8d2eba9d72277f0d58eea797c58abbd7bfc73172584fc2ed3  tools/llvm/include/c++/v1/__concepts/assignable.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+4ceb3e8967ba9ad627054d3271074eb848be9610211959a072c6cef7ae525f6e  tools/llvm/include/c++/v1/__concepts/boolean_testable.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+14af759501d3e28ff99ef9de392a035f3be59d30601fe1408137175056356447  tools/llvm/include/c++/v1/__concepts/class_or_enum.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+25fe853680a2cabee1ee4624cae146a73176a0c245bb41712149bd947be1baeb  tools/llvm/include/c++/v1/__concepts/common_reference_with.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+b76cc420d29aa1eb4d1578ac07ce8e348fe1cadddeaab75b118177b94178c1e3  tools/llvm/include/c++/v1/__concepts/comparison_common_type.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+8128dcc5bd9e824f189e16b0c4284c71da8a8ac7aef4045ab9cfaac2bd5feda9  tools/llvm/include/c++/v1/__concepts/constructible.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+d6f5ce04f99e90f89b8061560424fed80153a5d32da3201158aacf05813e883f  tools/llvm/include/c++/v1/__concepts/convertible_to.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+e86b5c38730d2fe08d07a9eaa655e07e03e7ea6cf1370bf1a08cff0410d83e6a  tools/llvm/include/c++/v1/__concepts/copyable.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+e55fd02f6a79e1661cae816f09e94aff15ec62200439ef02d089ded843c198d8  tools/llvm/include/c++/v1/__concepts/derived_from.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+062597ec7d9540170e04516daa9ca38afa8c70f636561d3b5cdd32b59150897b  tools/llvm/include/c++/v1/__concepts/destructible.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+0ecb303103ebd6a7c08b7671b9f0d9263266a9cc7d77861b51126f4324c68a94  tools/llvm/include/c++/v1/__concepts/different_from.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+6a537255ceb9d6e7b31397c5e8f672519411d5909e31ca0d40581b92af2931f0  tools/llvm/include/c++/v1/__concepts/equality_comparable.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+b9059b11a3d3462d8435f0b62671e8202a814c5abe590fa6b9badbe6ff5e1a66  tools/llvm/include/c++/v1/__concepts/invocable.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+8260facb74a102a20365f1def5960d17d8e9ec20b8b8c70a85b956787fef0150  tools/llvm/include/c++/v1/__concepts/movable.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+ae331abd7ed2c58b4330c0a694aa26e368031c13a01a958e9b625f005838d164  tools/llvm/include/c++/v1/__concepts/predicate.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+79d853349c033f074e3f16bfc64d9c8199f4a61ae163525a3789ad0360f65bf5  tools/llvm/include/c++/v1/__concepts/primary_template.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+33f490a1f15c9128be1b626b65571beb20f39317baa2ee648eca6be9a4cfa3f9  tools/llvm/include/c++/v1/__concepts/referenceable.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+e8cc0f2b18a28da7b288ae6761bb4560faa754d8d0c3708bfae37fd969556dde  tools/llvm/include/c++/v1/__concepts/regular.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+7e8239e69de9ed7c647f586bd213f1dd8cfb23155c61d299db8af5909ba7b7d3  tools/llvm/include/c++/v1/__concepts/relation.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+4647fb6f14f3d0650ac1ea6628e753a61a222a49f7ca59131c9f8f81fc1fda67  tools/llvm/include/c++/v1/__concepts/same_as.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+af5a226c896631b02327a4f96e3bbee11462baaa68b0d1ae8e63f1d540c0caa6  tools/llvm/include/c++/v1/__concepts/semiregular.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+e2a6a57fd2ba062a84dfbce5a9d19ff1e9bede6b05de38a93dd18c26c51cb5cd  tools/llvm/include/c++/v1/__concepts/swappable.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+49e2e1ad3966ef8b0b3865c8fa9c43aa0038a0b5f34b94b44e66e58f1d74b9b4  tools/llvm/include/c++/v1/__concepts/totally_ordered.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+a8364937ab0f214f004e1ff37c30fcb0207a56786b19b02c852427e6eea8b3ed  tools/llvm/include/c++/v1/__config	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+b2390ef3fc9b74ee8aa730c0b612b00cddc9346208098b2a245500706805956d  tools/llvm/include/c++/v1/__config_site	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+1a257441d7853e0c819d078299e474d84b7638a7588c3b89d0826f33298cd9be  tools/llvm/include/c++/v1/__configuration/abi.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+e1e586ceed3889c717b7bade57cb13b1e38946eaaa68190f396105e5a5e8efea  tools/llvm/include/c++/v1/__configuration/attributes.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+1ee896f8ea37668c203a4680418ebc7ef251bfe63e0493c7dc3dd8d9bdc1dfeb  tools/llvm/include/c++/v1/__configuration/availability.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+ab3528d3e89f32129ca188150b2fa51850d20312bc65b8733c358b3a18ba7986  tools/llvm/include/c++/v1/__configuration/compiler.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+331c70679841603599159bbe0d72fdf2ada6956a9a4ec58ab2560a0df2ce1d17  tools/llvm/include/c++/v1/__configuration/diagnostic_suppression.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+591854d7040d9f0cf672ebb5c85d7b9ddd0daab7bc18286a3dff8eaa7024da53  tools/llvm/include/c++/v1/__configuration/experimental.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+0e9d4d396a3b86bc0567b0fca03937f43b9c06bd770b66aec8342c39c4b18230  tools/llvm/include/c++/v1/__configuration/hardening.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+0e768e7562087d7b0c114ec35044efe791c8465d79766c90de7ee88f6a11f128  tools/llvm/include/c++/v1/__configuration/language.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+cdd2ad7c91f0b9dcc6ca40dddfb7be8053c9ef32dfe9db73d1664ae1000841ce  tools/llvm/include/c++/v1/__configuration/namespace.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+c5082606d2a83ac238390ecdef46eecf17e57afff1d39a8fe602da875e9552cf  tools/llvm/include/c++/v1/__configuration/platform.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+9f5af4a5251a6a6364a3c0d783faccaf1b56464579fbe593b886f95c89cae91c  tools/llvm/include/c++/v1/__configuration/pstl.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+fc0bdb0b17b4c1d3eafd2406b2297af9bffda5aeb91f8ad34defef806e589784  tools/llvm/include/c++/v1/__configuration/utility.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+b4e4f7dbb20ba21e4e3a622c206b6e1d365da83d8abb086181704b67e4587aa7  tools/llvm/include/c++/v1/__cstddef/byte.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+e93be166752824d41f35c64bc71b5c13c984a3ce64048a664e4b472b36159933  tools/llvm/include/c++/v1/__cstddef/max_align_t.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+b9f85c012045849937ca4f4d84fde347c0dc88dd4149b7ba6d55816214cbd10d  tools/llvm/include/c++/v1/__cstddef/nullptr_t.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+c16b4a1bc83107bdd4d5e2d96ae094459fa291084fb977495e2ea51970e86705  tools/llvm/include/c++/v1/__cstddef/ptrdiff_t.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+24fcce5e6d3c4a731254461a28148abe1f571c2e8790ab50442446ded352846b  tools/llvm/include/c++/v1/__cstddef/size_t.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+6eba5a5a8e10cda0d8700f2f3a3045b90b95e0430279b6ef39e28bbc50968991  tools/llvm/include/c++/v1/__debug_utils/sanitizers.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+56c395a6e21d9c8a682de5359d962008864979c8c6e3657ecd09612f2c6b745e  tools/llvm/include/c++/v1/__exception/exception.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+fbfec2741383d4f92c18770f473414361448885f82d0d620cfae55f0d37531fa  tools/llvm/include/c++/v1/__format/enable_insertable.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+f7de6800bcdca7bedbff5ba8bba058b44c4e48f7d3e88191014277ce221221bf  tools/llvm/include/c++/v1/__functional/compose.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+1073a79dcf49020336c7e20ce7153fa11a160843109456416cbed249a9e3635e  tools/llvm/include/c++/v1/__functional/hash.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+8077632512a3cb2c7d6707e16ea4cb1d0b78ac3121eea862a1b91400c73b4fe4  tools/llvm/include/c++/v1/__functional/identity.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+7aa5e6a49658963229d21f9bad105c1a1d1ef4c7bd43a4e0d4845f20fc900d7e  tools/llvm/include/c++/v1/__functional/invoke.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+2db1c17feed19dd69362242b3649c06052cf3bdb8f6dc3feb7dbfcb83af9a66e  tools/llvm/include/c++/v1/__functional/is_transparent.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+9acdbc0212650f3ed7683eae1d46b7fcbb7b849b1b9ec61e27620a5954b3b29f  tools/llvm/include/c++/v1/__functional/perfect_forward.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+2e953bccfd624f590e6e981485e19642053f547c54893a746053a020269bd990  tools/llvm/include/c++/v1/__functional/unary_function.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+b9d6326666db62e674f4efe5adbef48e870a2381de08021e93548acec2a902e0  tools/llvm/include/c++/v1/__fwd/array.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+c73b9806cafc2cd80b52fe247e4d0c917f29f32baf4e5ea8b5fdbe1acbead9a4  tools/llvm/include/c++/v1/__fwd/bit_reference.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+4465d56f10be4ac0340d502ad34f4a6f772a194d08e981eadcffcea91f138670  tools/llvm/include/c++/v1/__fwd/byte.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+5befaf43df62169554fca10902604c781b5620e12fbf796e181284247fe597d3  tools/llvm/include/c++/v1/__fwd/complex.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+b3ae261e58613d535b8c1dbc71124b3e14b221c7c37b570e09d5c7571e8598c5  tools/llvm/include/c++/v1/__fwd/fstream.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+2d26baab5b231afc99459e1e25f3d51206ead48ee8b243df815b6499914041ce  tools/llvm/include/c++/v1/__fwd/functional.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+848e053f445295c14bc43d7dba2bdf684a2d4437cfbd05df769989fa1a422aeb  tools/llvm/include/c++/v1/__fwd/get.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+72e9fcbb02102148a26e354c171b4108a47e885538b76e29802b09baaaad78fa  tools/llvm/include/c++/v1/__fwd/ios.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+a11a5180410e7eeee2e026cb392f45882ebc0a7e9fa0927403e91b6f5da4922a  tools/llvm/include/c++/v1/__fwd/istream.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+4ce993e742d2ea49235129acd00f15ef054c3b97aa96803636c89e62469f00e1  tools/llvm/include/c++/v1/__fwd/memory.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+fdf4324bbd8ce3e374521238cf0e81c3f099f3a9f3e9ede0aff52d7821d9e870  tools/llvm/include/c++/v1/__fwd/memory_resource.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+47da2c6752942575e2b8b6b5081decdad8cb407e3949481b0c33311c662bb63c  tools/llvm/include/c++/v1/__fwd/ostream.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+f8fde246162f539b8f2e9db1aeb57dc97f9341ac797718db9bceabafc9b21fda  tools/llvm/include/c++/v1/__fwd/pair.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+690180c6e3f09ca34495a72b26f82da7fad94d229474700843f7af7b351f7931  tools/llvm/include/c++/v1/__fwd/sstream.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+84e32fb3f42298dfab6b6ba2a74ab3b158c658bfc2b1dd07ddee51e4b3d37a42  tools/llvm/include/c++/v1/__fwd/streambuf.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+24078ff241336827cef80ea2b0c25681b9bf0e1390ceed4ed4a9e9ff88425256  tools/llvm/include/c++/v1/__fwd/string.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+ff806a696e86545cb5081df0fd3b5c2f0b31b7fd7259196660d7ea0f7ce451f1  tools/llvm/include/c++/v1/__fwd/string_view.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+56899aa1c11a2e041917f59771cd087605df3aa21901e74c04e4db68d6e8c971  tools/llvm/include/c++/v1/__fwd/subrange.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+1d7ae42f2804d06ef6f5b045bb78a64ec1dca68753b39ff4c53ef6febf1391c8  tools/llvm/include/c++/v1/__fwd/tuple.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+97197205b46fc74c3c82fe523a66e8a282edafbb326a8aaee4602ee7f8d9631d  tools/llvm/include/c++/v1/__fwd/variant.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+53d4dcbcdae10fdcdbe5c6a354aeb610ef713cde53e786351e4ef095eb4ced67  tools/llvm/include/c++/v1/__fwd/vector.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+542364c33da54c544c27d917e7679fe209f75b281da7a413129e6e64744c99d0  tools/llvm/include/c++/v1/__iterator/access.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+e419d50ca413e7c06f67c67cbe585ec5ef5f6c1b69d2c1c1ab366b38e26d3001  tools/llvm/include/c++/v1/__iterator/advance.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+ef69532195ee2378fb97e3a9faad6ffeefdf7d58e47eaaf1647cbc1a3ded6b30  tools/llvm/include/c++/v1/__iterator/aliasing_iterator.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+bad81c673e0c154111d366e8419aa80535aa6380a563f7f735b15b236df8ddb6  tools/llvm/include/c++/v1/__iterator/bounded_iter.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+b965457db7ed97ba56b933527698611596820896f61db08156f634fed0947062  tools/llvm/include/c++/v1/__iterator/concepts.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+5d9dbe85bc160104cfb274db77c42c96db4ba7cfd2e895ab827371a743111694  tools/llvm/include/c++/v1/__iterator/data.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+0739df2bc8a2b22f27c97ebd1777fb798cfdcf8bae6bc067ff1cd74ed40ad607  tools/llvm/include/c++/v1/__iterator/distance.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+355a39efe0a3b3cbc546c54a48e2f4ce143873f9b77975f1339f69239f898351  tools/llvm/include/c++/v1/__iterator/empty.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+c22867ad201427986e01cacfb1fad6bf0ac28b629667f8588f30d0ba63fa77ad  tools/llvm/include/c++/v1/__iterator/incrementable_traits.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+7a631c55e70c002c20e5a8ea3d473e2617c2e2a60afcdee00d6eb8c73087bb16  tools/llvm/include/c++/v1/__iterator/iter_move.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+3e86488da87f0c23f27b4549be2a7c0890336dfe2ea0875e5d064d3d6490863e  tools/llvm/include/c++/v1/__iterator/iter_swap.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+de1aa4947d6bc447548b2abb0db1d140c7a9981a5697ecbbf1021dc940554807  tools/llvm/include/c++/v1/__iterator/iterator.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+4c3fac6997bd8ade4b34be084df791e5b73fa50eb4730fbe7257a331ed8c0b50  tools/llvm/include/c++/v1/__iterator/iterator_traits.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+79bb74a72797c0f85ad4f5619eb10ef6cb20c6879260a89e18fb29836df2a116  tools/llvm/include/c++/v1/__iterator/move_iterator.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+277971570caadc3c1ce0e3d911c59e4354fbd0407d5161bc3dc1dfe5ad6e4450  tools/llvm/include/c++/v1/__iterator/move_sentinel.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+0ede1be1b1b203c89631ac1dfcf191a0d7e1b525f2637dc763a597221ff686d6  tools/llvm/include/c++/v1/__iterator/next.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+20b7ebd5dc34a1fb5f5b84e84560a09648750142be790315b86d7e66fe98a1c8  tools/llvm/include/c++/v1/__iterator/prev.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+66d109ec327578f434bfbbf8eefd71f93677ecba5cdacb1f774e9dc9016cad52  tools/llvm/include/c++/v1/__iterator/readable_traits.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+c6b10bc17c9c46483451b68edff94c2903d1bb2431150297a9ba47875fe05505  tools/llvm/include/c++/v1/__iterator/reverse_access.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+a3c86603a0cbda29525d92499a09fe64c57fcd24ea71d917a7b549618d6d2824  tools/llvm/include/c++/v1/__iterator/reverse_iterator.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+95d19c205a8edeead8cce974d8249521d04e79b3bdc67c5d01c62a4a04f88a6f  tools/llvm/include/c++/v1/__iterator/segmented_iterator.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+406e1b08a826d2fb16cd5327e1dbea442b8440f4d435c7be991ff6ad1e2b0f6d  tools/llvm/include/c++/v1/__iterator/size.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+df5bce8b6ac6f595e552a7c6345612d44a8a4659150d81eda8c2b0a9d513ee19  tools/llvm/include/c++/v1/__iterator/wrap_iter.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+abe469d5df6d8dd8f5d3ef6a23fb700826cd99ae7a91952e7554a3b5a914f8cf  tools/llvm/include/c++/v1/__log_hardening_failure	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+59b6ca98f8045d5aaaef74bcd26a42c94203349b98ad430b6aff10d5e1871f39  tools/llvm/include/c++/v1/__math/abs.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+188a45a458d7020dd592f99ca6edbfe820441fa8ddf9a9de9f3b8916b77b9dbc  tools/llvm/include/c++/v1/__mbstate_t.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+23a9509a1c71b6a08bf936c0cd7526cddeea036dfd63dbc09a7d88e25d045756  tools/llvm/include/c++/v1/__memory/addressof.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+5279f57d0e12aa6e4e781634e11a8173f791b59992e0319647ff831ae556a570  tools/llvm/include/c++/v1/__memory/allocate_at_least.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+6076ad6fc5dc3d22eb599028dd016a24080fbc3c2608ea1788a50f0f65ade9f2  tools/llvm/include/c++/v1/__memory/allocator.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+1544acfa10339724c3fea3f79278ca4f69f8162009c23396e6ec790961bf02ea  tools/llvm/include/c++/v1/__memory/allocator_arg_t.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+dcedb7a53f42df47ce451b8e2b8bedcd8d359f9b8b8e6428ea6a6acb12750b14  tools/llvm/include/c++/v1/__memory/allocator_traits.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+d2a42751673c82c521671b3d6418f7e902f1da122080a94a8699206c9766e00d  tools/llvm/include/c++/v1/__memory/assume_aligned.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+4d960abfa691daecc1274c0cd2d1b39be03cde397932ed11606882f070e90f03  tools/llvm/include/c++/v1/__memory/compressed_pair.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+291e04d7298c47bfbf72aac34f5422c173018e5f4b440b304c512a7e3099e921  tools/llvm/include/c++/v1/__memory/construct_at.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+6740f8ef81ce23df7c18ac47383dc0c7a625568f72def8c6cc2ceb3a185cc7c8  tools/llvm/include/c++/v1/__memory/destroy.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+d98ceb90307578b64c6e9f7d09ec7791e644f2bcf5a2698234f0629f0e474f92  tools/llvm/include/c++/v1/__memory/noexcept_move_assign_container.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+9305e7ab1a712531577a44f0bafb7f6ec2dc55f945dad8b67ff70ac80db74699  tools/llvm/include/c++/v1/__memory/pointer_traits.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+06fab932c2c39f6b0a1b1cccae94c4308ddba216e0cd4f715dc3f63ce1092453  tools/llvm/include/c++/v1/__memory/swap_allocator.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+db96a31ade77213698d03d777a840ee576efe3db5d72a1760e7e64161164d33f  tools/llvm/include/c++/v1/__memory/temp_value.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+fafcacd39347844ff79be2c5d0a1bbcdb5ba3350b9fcd1bdb28575682f73df43  tools/llvm/include/c++/v1/__memory/uninitialized_algorithms.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+a8789198629140a577b4a4033a9a9a74d66c7eb0fdf29385c79122be66edd870  tools/llvm/include/c++/v1/__memory/uses_allocator.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+6881bbc3b3bcdb95d305cce6d3b995cdddf9e5a493a21df33abbd9fca8247fa8  tools/llvm/include/c++/v1/__memory/valid_range.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+72115e7feecca60bf00cbc764ecebd61272f2880b113776e1640edfb3fcd0088  tools/llvm/include/c++/v1/__memory_resource/memory_resource.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+ee116fd3ef643bdf36c75fb0a0270f516e01dacb52aaded638987e95b58f0b29  tools/llvm/include/c++/v1/__memory_resource/polymorphic_allocator.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+5299d22193d38bcacc5d000bc2dcb7bdaa49117dbca9c0bf0ffe3107c572a32a  tools/llvm/include/c++/v1/__new/align_val_t.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+dfcb409bce1a9bc2ddc2774338119c1e6dc4c59175ba7d398a7547e162563087  tools/llvm/include/c++/v1/__new/allocate.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+fb5962e6659ce84d1c7cda3ca57ab5a96151c6becaae9dab15f0ffaf79555472  tools/llvm/include/c++/v1/__new/exceptions.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+e0553ad32eca0d5c436995d9fdd53162802eeb305be9e12be6cd940a8908d784  tools/llvm/include/c++/v1/__new/placement_new_delete.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+e83d6b467c2b76644fcc2b6214da0ee2532c1cf26a3f960d239b789ff2746f8c  tools/llvm/include/c++/v1/__ranges/access.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+a254253f3a306092fdafcbd8dfa951e9d8f50514737cfd0676b5b9241110c584  tools/llvm/include/c++/v1/__ranges/all.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+8a802d76fbb615bc84eae2266858e4dfd5750ff1ee4ebdccfa2e96d291462ef6  tools/llvm/include/c++/v1/__ranges/as_rvalue_view.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+02a23465a66f61cb33ea5f876aa75e6b51a2f5a680b65161b973cc1da6772bae  tools/llvm/include/c++/v1/__ranges/concepts.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+e37255c7ddf42f554e46954cfb17d372e2119cae34af2c665257ce7c05e623d5  tools/llvm/include/c++/v1/__ranges/container_compatible_range.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+504fd269dfd69c7b6baeb66a3efbe79f61f128144bf72a794a031e65ef07c1b9  tools/llvm/include/c++/v1/__ranges/data.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+c511f9f9482130cda6a84c62d19b0d831a08741ed007e3cd941c541a00b0e467  tools/llvm/include/c++/v1/__ranges/empty.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+7e94c8ccecf1a8e413d87d5f415ca10ba5a1f1edbf90ffe434a160639ccae0e0  tools/llvm/include/c++/v1/__ranges/enable_borrowed_range.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+cb9b41261b6e8eebc493b96cf7871d276571989ca31fd8cc2f6a80910ed7bae7  tools/llvm/include/c++/v1/__ranges/enable_view.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+2b0456c774e4eced3876f613a69e24fba877a4d6fe38977bc83dac81cbb164b8  tools/llvm/include/c++/v1/__ranges/from_range.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+77a602b1c3ba71862a5d7fff4a947cd90fd7b8f302f2c03153fb6be086774f6a  tools/llvm/include/c++/v1/__ranges/owning_view.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+aa0a28c00186a5acf61e3930ab59d5fb1aebd573bf85633b2c1b8301ef95b223  tools/llvm/include/c++/v1/__ranges/range_adaptor.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+672d0ce3cb362c6cfea9e4d7c44bffa7fbf5cea31e5c51766421348db0b4ea61  tools/llvm/include/c++/v1/__ranges/ref_view.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+806b7e90c57e06a26aa10c9acfcf65a717729630c4c59d6bb68b703c91e6e180  tools/llvm/include/c++/v1/__ranges/size.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+cbdfd61332cbcf383e0a6910ef96b746ebe7e916d394be18596afbe185c5e13a  tools/llvm/include/c++/v1/__ranges/view_interface.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+c989f5f1a2ba4c8245aec2e7747f09a496b7de696983d376bfecaf202bfce55d  tools/llvm/include/c++/v1/__split_buffer	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+2677e8a6fe4469233279818ed7ff9eb5a204faacd0011f6706f3df5a8785df86  tools/llvm/include/c++/v1/__std_mbstate_t.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+92b420f36419c1e891899ddcea938441fd80c4bba93daac4d48e41829bbf5ce7  tools/llvm/include/c++/v1/__string/char_traits.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+7fc0f51f32efb9bc80bb2cf9248d39b3b7916239e5e50ee8676f49ad7f6cf238  tools/llvm/include/c++/v1/__string/constexpr_c_functions.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+20c0832484122e823f90b1c3c9000d43ffde4367df4aafc36c43d988c2e4c366  tools/llvm/include/c++/v1/__string/extern_template_lists.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+de1ed757508518e13b837c76a65c0e1a96a9243f2d617ead40c898a7458b662d  tools/llvm/include/c++/v1/__tuple/find_index.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+f24c3bf22b5ed77c419fa69b9f23004e72420e1909aa860a74b36634b8d77553  tools/llvm/include/c++/v1/__tuple/ignore.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+8a39f58f71e2c3cd91c3959020a4e6353ad0a73e333d74bd6e2f20f998226920  tools/llvm/include/c++/v1/__tuple/tuple_element.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+869fbea48a150a96fafc998b0163d0f08b51b2448456d8299f654a1e2ee5d9bb  tools/llvm/include/c++/v1/__tuple/tuple_like.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+4613434944d578ca5181b301486868aa967ec57bdcbe2c4bd200845943213360  tools/llvm/include/c++/v1/__tuple/tuple_like_no_subrange.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+a987a840b895462d5afd2f93e7726a8dc8c9444d54df5ceb5e131df5449711bd  tools/llvm/include/c++/v1/__tuple/tuple_size.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+d50346dbf3a2e83429eaf175dc71fa72b2e67fd393acd1687fd0b0f3c0b1102a  tools/llvm/include/c++/v1/__type_traits/add_pointer.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+54d581bc52f40716aef077c8c7caa60db011fd2f0cb671f44e7e3b857f3c8bbc  tools/llvm/include/c++/v1/__type_traits/add_reference.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+bc02f17b2121f82dc4097210640597304d40cad399d6549f6b79a165a495e554  tools/llvm/include/c++/v1/__type_traits/common_reference.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+cae9cf4521d0516234874905b777a373fd7aab667232d1fa70a61aa4cf5dbc73  tools/llvm/include/c++/v1/__type_traits/common_type.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+619851fa140d3adeffcb64174417871ec47a3e13af7c53beace1dc4817ae37eb  tools/llvm/include/c++/v1/__type_traits/conditional.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+ce575adb860caf31d61327b9a2eea2eb246fe397f6753365ddc2344c1d186a30  tools/llvm/include/c++/v1/__type_traits/conjunction.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+cfc0db419243be636ba38c98e54981733e0338da97de8402e20827addce53b84  tools/llvm/include/c++/v1/__type_traits/container_traits.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+87a6ed1b79d1d078ec7eab8ceb8336f6353dbfd18e7253cf94f0ee7611786d7b  tools/llvm/include/c++/v1/__type_traits/copy_cv.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+d5c4e466562d61471f3e28afba82e66fe77a5dbff0d009ae2a85a35630ef18ea  tools/llvm/include/c++/v1/__type_traits/copy_cvref.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+6470002fa8904594d2789966324d7efb3f519a4bfe9ad4397f85e4b9036440a2  tools/llvm/include/c++/v1/__type_traits/datasizeof.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+2954dec2f67b37b27bf26f717a4d1b346f8ec996a9b3fbfb0fd5392615cae9e6  tools/llvm/include/c++/v1/__type_traits/decay.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+2a5f07c7177553af4d6a3b5500a8f0f567bf8b4270dcf0cb98e60c6996bd1189  tools/llvm/include/c++/v1/__type_traits/desugars_to.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+e231c0b26ebaade3ac73b137628377b074ff3d31ce85b5dfc44256f917c3a157  tools/llvm/include/c++/v1/__type_traits/detected_or.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+22bf28e6131af99318fee512c69cce214a6e76e38cd6d2683ed92584fe0fac0c  tools/llvm/include/c++/v1/__type_traits/disjunction.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+e1146435700e53985c2ddf9b6218dd3ad6c71743688a1ee037881b68447de4ca  tools/llvm/include/c++/v1/__type_traits/enable_if.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+adc9eb1dc77c65cd390b220934f468e85980309436a95971e14c0ceae43ff5b7  tools/llvm/include/c++/v1/__type_traits/extent.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+dbe9c355794597511747e5cc751aee69e45ba84cd3c39aed2bb6a4a42675cd59  tools/llvm/include/c++/v1/__type_traits/integer_traits.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+bfe1bd9701567eba5e5d0978cf0aedaa107555c70e609ff9b845d6f7b4fb7491  tools/llvm/include/c++/v1/__type_traits/integral_constant.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+eb40d81fad1cd1718b83d597765c61e5609a0cf48f2ac6a44843879f73fc4c83  tools/llvm/include/c++/v1/__type_traits/invoke.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+a5dba4330a9eff2057e32ca066dbe1abb18f74c875aedb7ebdeca569546a7482  tools/llvm/include/c++/v1/__type_traits/is_allocator.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+5ce3a1ad69ab4b7a6b82ff6934353e825597cbc54f165b6adb493b74460ea3fc  tools/llvm/include/c++/v1/__type_traits/is_always_bitcastable.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+04983384c4beb1765c6e4736873f606cd1a259d7c8d335f4812e8af48e0cec83  tools/llvm/include/c++/v1/__type_traits/is_arithmetic.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+eec0091f699e8b7d1be6882d510374073409205f52091522b8164706665da549  tools/llvm/include/c++/v1/__type_traits/is_array.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+b4f4ddcf1d552fe1e276e764b56a23850bf41da3fd023f81a694702962bd9c51  tools/llvm/include/c++/v1/__type_traits/is_assignable.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+5de0e1fe39822912c88549b90f40ce6f0fbce2ee125ee92d5a4f48c7dd597559  tools/llvm/include/c++/v1/__type_traits/is_base_of.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+92f629a5b2900dc30ccc5f06d800dd06b203cd8fead96bab3625ecfe6c35b54b  tools/llvm/include/c++/v1/__type_traits/is_callable.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+c6f5854dfb7338ee1a0b865aa2962abfed352d3b51c489f0fe7c8618cc62d789  tools/llvm/include/c++/v1/__type_traits/is_class.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+1661364960350d9bfe50ff848dc5b81333ced2c5e3219492eebf8360279aef45  tools/llvm/include/c++/v1/__type_traits/is_const.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+dee1486294b6e4a9c8048e50a922b44df8b0a049549fa5e33cc30be305a5cfc6  tools/llvm/include/c++/v1/__type_traits/is_constant_evaluated.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+977ec35da299048aa3657a264f8034e79c02be99ee2bfee85d779f1120294668  tools/llvm/include/c++/v1/__type_traits/is_constructible.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+18f942e759105a905254f880e5a03f377c641f9c0c8b81dc89d819a3205248de  tools/llvm/include/c++/v1/__type_traits/is_convertible.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+7875dfbb855242d2620731ca826a6a9d5f50a7bc9696bef78ff9349f078cfaa5  tools/llvm/include/c++/v1/__type_traits/is_core_convertible.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+1e38c94f49c102cb3b13404e84ba088f079443fc0f040b5c4063a558c7075e88  tools/llvm/include/c++/v1/__type_traits/is_destructible.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+4a846495c2e82e44cc0b36091b28c5f2323f582000f0f5661e9d8f187ec017e1  tools/llvm/include/c++/v1/__type_traits/is_empty.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+3a814c6e94530228423599705d2ff1b035920ce5b6400674344ed491638de779  tools/llvm/include/c++/v1/__type_traits/is_enum.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+7d47da46940d9f15b0d342e46703a7ae97185908806698916b9f92882554fbfe  tools/llvm/include/c++/v1/__type_traits/is_equality_comparable.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+c57bedb4fb0aa8117bce8e9d6c93bf440ced5b2becb166f3f917edcde4168426  tools/llvm/include/c++/v1/__type_traits/is_final.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+7ca8d869d0b2ab5973b1122d6546b911b11fbbcb166fcdd29e494725fb08a384  tools/llvm/include/c++/v1/__type_traits/is_floating_point.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+14bf2b3e55c908a02312f75098868b2781f93a8059696a9ceeed4072c1c061f1  tools/llvm/include/c++/v1/__type_traits/is_function.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+8bb3dd778dfc880231c874cd1af0dd43a73597f70fb12fc00a61de3d5f2ac566  tools/llvm/include/c++/v1/__type_traits/is_generic_transparent_comparator.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+e0bb7b87d599de4fada71d7b0c4ee8014b08c97bfd561a13d2de76c3a34edede  tools/llvm/include/c++/v1/__type_traits/is_implicitly_default_constructible.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+1519de36ca5d6edf62871b2c080a91065f460ea48e6af38daeb5b1aaa9865d86  tools/llvm/include/c++/v1/__type_traits/is_integral.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+ef56611b228f6e1a3e21a9a0021aab9708f1183df117edc89231f5f155cd4cd4  tools/llvm/include/c++/v1/__type_traits/is_member_pointer.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+b66f5257a7086c00a28f4b292977fa5a4e4c09ee12d3513d39243f67a63cb47d  tools/llvm/include/c++/v1/__type_traits/is_nothrow_assignable.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+00a0e6bf1bbdf47458428b98b23374fb2506a2b3329a161ca4850868c31853f7  tools/llvm/include/c++/v1/__type_traits/is_nothrow_constructible.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+8df34ef9466ba580399213050f696f41c7bde308591f33b04ea80122891d91e2  tools/llvm/include/c++/v1/__type_traits/is_nothrow_destructible.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+211818438a53ed3f50aca9cc9389709916cc8adc9e379ea6cd31e4fc1af19183  tools/llvm/include/c++/v1/__type_traits/is_object.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+d4fc63c365a495477a76b660f8db07ea6c98b25c28266d9273cbd6de0bdda9e3  tools/llvm/include/c++/v1/__type_traits/is_pointer.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+07a75363dd634bd9e640db3bb3e9d08f587b81e3f683446dd4c88d53529cb120  tools/llvm/include/c++/v1/__type_traits/is_reference.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+1cee86d0487544d155e0ac26ce3088f4b85701f681e03597b56c59fd8f09d93f  tools/llvm/include/c++/v1/__type_traits/is_reference_wrapper.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+a786aaceae7534bfaffa74475b9675b52ffa8111e81f7ecc872a0a2c58f138c9  tools/llvm/include/c++/v1/__type_traits/is_same.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+3e981a96482a2cafeccbbf6086e6f119b74cdaae5b0965e498f5ea3e3314d6c8  tools/llvm/include/c++/v1/__type_traits/is_signed.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+faf6cf6bb7e466ff3c2e7fa5783760414410e891c2bc2eb8b8774dca7fc03b06  tools/llvm/include/c++/v1/__type_traits/is_standard_layout.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+6efee5530ff8667ae30293fc9b0e01b98941c41dc141ef71899d8e16730529c3  tools/llvm/include/c++/v1/__type_traits/is_swappable.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+57fd64a462b32a9751b3d03212c862eb42a5b49521cfdfa4726ecc617f1565ac  tools/llvm/include/c++/v1/__type_traits/is_trivially_assignable.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+4105ca9fdf285b61befd54eac7d5a66353c2dc9e670ad08660a2d14453e75cca  tools/llvm/include/c++/v1/__type_traits/is_trivially_constructible.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+77dd6ee9281322fb0f8a5f791af6a9394cf6ee35ac74632a09f798ffe2561484  tools/llvm/include/c++/v1/__type_traits/is_trivially_copyable.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+c257c01eb72fc9538a1178a13d6e532ad2d5d7b3c0e948cef2ea14f238d78f61  tools/llvm/include/c++/v1/__type_traits/is_trivially_destructible.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+cde66a713ad65b8212dbb755ede76d584509698d31a49c19e1d3800ca53f9c58  tools/llvm/include/c++/v1/__type_traits/is_trivially_lexicographically_comparable.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+18954c4763188c59166c06a6f5e2290cbfcb1ccbb1be8e8036c42e20cf565335  tools/llvm/include/c++/v1/__type_traits/is_trivially_relocatable.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+8b1ed77a7c926780bc9c8e410f76940d8674f980c76ad4daa8c9ba382eb75ce3  tools/llvm/include/c++/v1/__type_traits/is_union.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+c9f2173aba57dac53202ab03d2cab85016030f8a5c127b5c350ca94786caf234  tools/llvm/include/c++/v1/__type_traits/is_unqualified.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+7b4464a218f32f8f2c0a908ba95495185775bba4a3fed222e41a075a1759452c  tools/llvm/include/c++/v1/__type_traits/is_unsigned.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+81f028d7d85b44bd98897ec0b8ba48ea7775a09fa7fc7f79cb08598ea9bebcac  tools/llvm/include/c++/v1/__type_traits/is_void.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+22b9e22f11e4ee03adae97b6a27d053e75c18e9b1e2b013a0f15d1bed97dd957  tools/llvm/include/c++/v1/__type_traits/is_volatile.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+7f06c113f10a66c1888c75d1afe43b7b87f2b77bb388622e00b58d182d909860  tools/llvm/include/c++/v1/__type_traits/make_const_lvalue_ref.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+02267cb58c9e00a38edf7623a8974c5874ec89b1a8fef6cb713e93a3a63f25a6  tools/llvm/include/c++/v1/__type_traits/make_signed.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+fa6732be816377e896f626441d57ef32008c8b529a2452894be7582aa5d511f0  tools/llvm/include/c++/v1/__type_traits/make_unsigned.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+5f97b07aebe38da75d99b3e64445f846923a9f7dd3f875238d09713582ae842f  tools/llvm/include/c++/v1/__type_traits/maybe_const.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+c0a3e7a7d8a0b183cff37090645142ffe5e90b7d31ba6bf3387968f7a58ee954  tools/llvm/include/c++/v1/__type_traits/nat.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+bee187ed859f072ec9da9d8b6c4c3d592254a2157c477d1afcae48e5baed053c  tools/llvm/include/c++/v1/__type_traits/negation.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+a60ed97070e2687195a08bc6f59dbaad9a7d8e3beaa55e8036a502c2273b36bd  tools/llvm/include/c++/v1/__type_traits/reference_constructs_from_temporary.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+32aa66947f65f8101d5aedde63fd981ebef913c4f8d48fab0be7927250cc774d  tools/llvm/include/c++/v1/__type_traits/remove_all_extents.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+cff3a93c4ddff74ebee16a093583f36eebfe12cdb18ba3358d990dd12e945093  tools/llvm/include/c++/v1/__type_traits/remove_const.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+76d2bcf641580f423c25d50b16088ee8cb880d20f80a511f1ffe03483035b7cf  tools/llvm/include/c++/v1/__type_traits/remove_cv.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+feca0afc99b7b89d7e721d24a4931c1de92703b6f8453ddd52b6868bb5f5e6a3  tools/llvm/include/c++/v1/__type_traits/remove_cvref.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+c02dd7e2825bf11ae6b54a2aa297da8b3a6f4a18e604745da1b75fa1e9a66c0f  tools/llvm/include/c++/v1/__type_traits/remove_extent.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+ffa7b3d0366333d0d858a72b3677ae1b87409a3c0b164f565633832f5a20b0f3  tools/llvm/include/c++/v1/__type_traits/remove_pointer.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+15e033053b1e90f341b46a3edd1e84d413bf165ff27f60c8043a92b67b86e56a  tools/llvm/include/c++/v1/__type_traits/remove_reference.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+f537ef1527bb8c00132137e8c59b5a8ca9e4e1e735f61de9f0e792db1c39fac5  tools/llvm/include/c++/v1/__type_traits/type_identity.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+ba601b4fab2fb84b43322f07e86eaa8724d7359f00ada9fb484e6708a8c9ba7f  tools/llvm/include/c++/v1/__type_traits/type_list.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+0e098209e995d6563fbb2772a60ee8c4c9ce6a3fa37ae3f7efe90f2aac175b18  tools/llvm/include/c++/v1/__type_traits/underlying_type.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+fb7eef8c55951a14af38a391e16fbbc0db127b59ced75702331af01fe2db361f  tools/llvm/include/c++/v1/__type_traits/unwrap_ref.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+87d7aefd93485048c5b14d825fb3a8aeacf3791a559cb758e1acf5d525791358  tools/llvm/include/c++/v1/__type_traits/void_t.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+10c542f9493fc3f2ed46e498cda2c8d408ecc578ceef1df9272908143bd22b8f  tools/llvm/include/c++/v1/__undef_macros	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+03387eccc20273c433c5f1ab17cfa4d5b6ec9cfed096f6b8a2b651e3f3f12b9d  tools/llvm/include/c++/v1/__utility/auto_cast.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+a0aea113c50269ea68073d1213f11f80ae8f4c4d5f2fac0ce39f6d6a3687f8bf  tools/llvm/include/c++/v1/__utility/convert_to_integral.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+4d7bc6b962cf0b3c43f8125c9b4e30bc5237f9b400d3792814c13a86c5a3cf75  tools/llvm/include/c++/v1/__utility/declval.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+c16c59ec0daea7c1392518439fd31bef8f58cca1595db63ebc9d49b409c63570  tools/llvm/include/c++/v1/__utility/default_three_way_comparator.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+bba1d71f39d5f96a42593d6c7b26240359d48de4274dc9272c89276933ce284e  tools/llvm/include/c++/v1/__utility/element_count.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+22301ff062605f9dc3d716ca1dbcd3c79657d1d26f873de1e2543a1c94c39e17  tools/llvm/include/c++/v1/__utility/empty.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+90613259c5cce6ed23c916e683637221c52afcb5350e7e4d497e058c69c79b41  tools/llvm/include/c++/v1/__utility/exception_guard.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+0f5b18268ae2b7b297de1dc371f6c44ac133f29277bd688a2a882fec43d4a63a  tools/llvm/include/c++/v1/__utility/exchange.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+cef4095815918f2b94476a80fc8224f0efd9119b4b703f8c4e6314ba32e000ac  tools/llvm/include/c++/v1/__utility/forward.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+a80b6b2fb0270ebd4f911c954c0439a920ed7970604b07986bfe005fb2bb0215  tools/llvm/include/c++/v1/__utility/integer_sequence.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+7c3c44b2009f6d96a5ecced8b8d42f3d7c0d5b1c3278ddcfbb915d79de22aa6b  tools/llvm/include/c++/v1/__utility/is_pointer_in_range.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+6a821e0b29977cf11890b20ee571e398aa32a1039d47d57d26b591097068aa28  tools/llvm/include/c++/v1/__utility/move.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+b32da1853ab4ab5915e4b2b0d11427fee30f482c204c70dc42d527efdd012660  tools/llvm/include/c++/v1/__utility/no_destroy.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+730c844543c49bcf8f7941e117fdb902466f54ac4ab9348e201f6931f56b1cdd  tools/llvm/include/c++/v1/__utility/pair.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+82b044fc726202a1122a11350ee915b0c6b5c345dcdde01695145b55f40508ed  tools/llvm/include/c++/v1/__utility/piecewise_construct.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+8cf3d4f288831d3166fd41ac888453926eecafdc8a0ff67dfcf08abe6dbf022e  tools/llvm/include/c++/v1/__utility/scope_guard.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+21799a6a2c9346b3f594a09b74bc5117f3f0b920a4faba08a78d22cb66bf713a  tools/llvm/include/c++/v1/__utility/swap.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+4cf2e18ce377540c44f45780d74ff5d6634227192a1c6dba6cedb5436cfa1834  tools/llvm/include/c++/v1/__utility/unreachable.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+ec1e167199db33c1b108a354008478676dc4a2a9f1a3a003b5358ef298ef370e  tools/llvm/include/c++/v1/__vector/comparison.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+98fd234cb724ae7621c6a9c398ca720178c8f1912028c5e1cf414787aaf871af  tools/llvm/include/c++/v1/__vector/container_traits.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+b37b70981c0efc502728b2299ee78502820c1747293ed334ac3f239738313efe  tools/llvm/include/c++/v1/__vector/layout.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+c9bba3b7a775294b1880b4476b98f5446cb143d230434653e7d25d0afeef0453  tools/llvm/include/c++/v1/__vector/pmr.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+0fe1aabe2f751959559c11ddb4b1277df411d0fd931a3f2a9f179c74b123d887  tools/llvm/include/c++/v1/__vector/swap.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+4d4a16df1307964260e23f8c18e4b9736bfbca89ce5097177b1c2700644d3238  tools/llvm/include/c++/v1/__vector/vector.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+b45f4f184752e0fe725e97bf26e1ff3807b463242404b6480cd8240607980dbf  tools/llvm/include/c++/v1/__vector/vector_bool.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+e03a2b3e4c60ad97cead847798da650da6984fc986d40a2e714fd11895da7fe0  tools/llvm/include/c++/v1/__verbose_abort	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+fbc3f459e6d7a4667f1ad755be5066ddbf65013e3af6b5d2af69c045f2c2f255  tools/llvm/include/c++/v1/__verbose_trap	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+c482fe05dad9f4bda7da953c0dac7e8d132b177efa2d05a3b49189c36224d5f7  tools/llvm/include/c++/v1/cctype	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+17c339db7b7abe6d4329d9106dac1db277062c44910b0122161c0d2d3f8ec17b  tools/llvm/include/c++/v1/climits	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+7f06477f37f264c5fecc391c65697d1749151bc53beb8e45e04adf3c286074ac  tools/llvm/include/c++/v1/compare	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+5df941a16c69b0ceab18c14d3ca9a59fabe25f42bed98eba74a7a1315eb2badb  tools/llvm/include/c++/v1/cstdint	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+5b5f9dfafabe1feb541a6bd6498053e602c4067d949dff583cc7e49a1f39ebc7  tools/llvm/include/c++/v1/cstdio	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+10b4706bcd146b141389fa8952dd496e685883b40a0ff5e4b76304be459ca9ba  tools/llvm/include/c++/v1/cstring	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+61fe0b3de6acbc4625c11dcec42b88fc26fb5b3c2a2352c9d7aa6e05ccd9609e  tools/llvm/include/c++/v1/cwchar	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+f89b4f0d27050dfc9d4ac613ee9e92e031b31090b2308a9ca43989891525fcd4  tools/llvm/include/c++/v1/cwctype	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+9e07f16cf9167f6bfb156b3cdfd6866704530910e0ab722ec0e2d4e3d79c3709  tools/llvm/include/c++/v1/initializer_list	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+2fccf5abfad9aa67b4d702a08bd3b2c3403e62d8b30ea6c702238a47690a42c0  tools/llvm/include/c++/v1/iosfwd	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+dfb85fd064add2261a06407555d559dc3c39cc3e705f4e43f8e36d1628b7acd2  tools/llvm/include/c++/v1/limits	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+c7b1488287bc405c1eb1c44720ead99f0a810d09fe14f132592eaf34bf0da5f6  tools/llvm/include/c++/v1/stddef.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+abd1b5582f8fd06336623db949de41c8b462f0b4cd0aafbc905205c2ae8abe1f  tools/llvm/include/c++/v1/stdexcept	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+d45aa558595b463846f22d137eea6cda32b50805c393ecccd731b54bd13edf5d  tools/llvm/include/c++/v1/stdio.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+9c4f5e0b45402e668facad3a0e0531c8f6b6aac99fad4cdc07d9aa83f6489d9c  tools/llvm/include/c++/v1/stdlib.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+8600f250ef1f8e089c1b28ef1694785275a97cc6fa741e4702d62ba00360f0d9  tools/llvm/include/c++/v1/string	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+f54c7e8d7992856cf1d0c7d050ef45486b82a0bff90fa4ab2e7026999e117227  tools/llvm/include/c++/v1/string.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+65f69ff30d12a37eb0d417188bf7358ec7f6f378014b4e2c963e7f0c6deec307  tools/llvm/include/c++/v1/string_view	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+1cc3f61de7e5d1ce98821da4125e8d5309da57e9efe5a1a80ef4c08a4482ddaf  tools/llvm/include/c++/v1/tuple	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+8e5ac7de6c7f8124671f291e4a914f23a360ea7ae432af5a7bf1c22f29c3b54a  tools/llvm/include/c++/v1/vector	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+53d71be131b7f451964e597d8043b2bbf68d25aaa602c91a00fe25495feed360  tools/llvm/include/c++/v1/version	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+90e327a46fb9a901cff1fa623e68e1cfffb461043090d26a75281a6532b2981d  tools/llvm/include/c++/v1/wchar.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+24dbb6aa8f2e33c4c5e07c7dad6decd3a72219b8c936c9eda392c198de783f6f  tools/llvm/include/c++/v1/wctype.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+0793dd222c4722c38baf6e01147d02fd2c3cdac98825d8eb0663da3fb870703d  tools/llvm/include/concurrencysal.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+ffb21bafb421c7bf4ebcdf600945c867fd9639a75ad38c367112175e8f90cf57  tools/llvm/include/consoleapi.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+12ff3d324b7c12c829690f6aa1fb42685fb0cb950bbde9e2adac945f705dfe13  tools/llvm/include/consoleapi2.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+0ba54fe915b2041496535f769d73669c27e214acc660d9cd5cef068b191293d1  tools/llvm/include/consoleapi3.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+ced98e18a9592ed7e773959646d9d7d124c6af894a5add724de166d2bb747232  tools/llvm/include/corecrt.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+6be2e376b35f789dbdfd3f8475592680b9b68bda08db87eb569805162a4aaac4  tools/llvm/include/corecrt_malloc.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+0cb7f3b4b55f8924de6d706b0f3186957751fb241ea304c62fd933d021bd6c32  tools/llvm/include/corecrt_memory.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+fa3101036eaf98d9fdc2a13b8d2edda62735f91bfa73f1cb4973ea88e9ba2486  tools/llvm/include/corecrt_stdio_config.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+f3160ce38826ff7b4380d767b7ff79e2c508b793cfd069f9d03fcf03b8057284  tools/llvm/include/corecrt_wconio.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+ef9cea6256feaeedf7abc3cca1b2cb27551d8db61ec6ef2e2c4db83da4930ca1  tools/llvm/include/corecrt_wctype.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+b70d05560fd07e9f332ec2839e31aaf5d94f53ca29bc7675e6a954efada30849  tools/llvm/include/corecrt_wdirect.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+4a774e9828acbb7256fdb59ff4237759226dd0e9d2d81a002781d8104cc70495  tools/llvm/include/corecrt_wio.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+5e52cca00833f4e5b0a3cd88b336c841b4ba9d521512a86cf714788880f0dcf6  tools/llvm/include/corecrt_wprocess.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+91445dbb4fdf031a0becbe91402ecf695bb02208c70783e5f0174df46f6f253b  tools/llvm/include/corecrt_wstdio.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+bb082a6c0142c6d0d559b9338d96718b05ba8c2c3b2f1dbc8db03c3109f82298  tools/llvm/include/corecrt_wstdlib.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+29904a6997ed1284d185a52d5f9d05bc3efac353842da62fcfa0019f733a57a4  tools/llvm/include/corecrt_wstring.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+b64b1f2b7e531df217fba50c4d7a692d3c5800fc4dcc4f32744ca03b610af31f  tools/llvm/include/corecrt_wtime.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+b228a8e464b85e55a92369bd0a348a6daac6d5a486a9d2d5f281f7826931c891  tools/llvm/include/ctype.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+67e646df1375c449da19a06c9df8a3b097d55b4a7b9f4cb14e6d6dcf3f4c1b01  tools/llvm/include/datetimeapi.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+e127134104ee20fc978dd0fadebc5b3d5a9dc9671a662b2b1faa04d9341f0905  tools/llvm/include/debugapi.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+64cb9d930f9c88d245e1ff9b0e8a70b7908b866e2bea59ef6fec3310f94cd5da  tools/llvm/include/driverspecs.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+fbbc422008445e0f0977984361d9fce142330474a833bce97d051c9b7825f466  tools/llvm/include/errhandlingapi.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+0793d4d3d6570743621c91ee974712e52782ec9a51e8bec2dae54863727c67bf  tools/llvm/include/excpt.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+8364154f1a79cb24e603d7a7a78b63a160ef95c042ea269428452f1ea11414ee  tools/llvm/include/fenv.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+10ac48000b0ba52a070f234350050219fdef9d76df40fd6fcefd514e1a22b19e  tools/llvm/include/fibersapi.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+2484faf2d31472d77d80f8f0c189cbf399cc1e739021888b20aefbb32d8bc11b  tools/llvm/include/fileapi.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+db1b59469181d25bc6af79aefd7e8a3cbcae414dcddfafa2babe57b13365e7da  tools/llvm/include/float.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+a2820debcc6d750077e124af2b39367c3d062030d5b9dba08ed11a0620ab9743  tools/llvm/include/fltwinerror.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+a3abcf6f51b8f6f71361149dec9e8ff1b1f0d88a123e8df9a34a87b83e614b17  tools/llvm/include/guiddef.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+f5f310cba9ef7d9c67bc30349fa73572847e77ed356a166ac5e5f435237bb335  tools/llvm/include/handleapi.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+df14bfc992e90063ac3d84be5ff19c337de70940e98a120483ab6a8b6dd14070  tools/llvm/include/heapapi.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+2252a08b95723dae469b7e1823e29b05398f44b8dae85bf8bb559fb71ad5443d  tools/llvm/include/imm.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+854f3af829a6d15a7953522222bd58a6e2003fd0af62040d460edd5da0fc18c0  tools/llvm/include/interlockedapi.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+b6f3009deafc246fd8e6ae6ca82b4a9c117698207cba5a77cdd2ea48bf367ac8  tools/llvm/include/io.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+c67f787db7ac1dbc8d0de3381363031435d29c4d2c0c3f081845b72f10ce7370  tools/llvm/include/ioapiset.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+6afc405b2c6363ef100a3636bb71800f92ba31d26a29a06c13e09f1a0f72b743  tools/llvm/include/jobapi.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+2e833e64560d500c8c7919fdfecaadb1a96b6cd7c4ae83247f8e8bb67c5025fb  tools/llvm/include/ktmtypes.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+7bbaf8aaf54d093f7c9ad2fb05d4ad87d09b4ba0af9451ae62fe613378a06042  tools/llvm/include/libloaderapi.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+813519dbee6f549175070a0e7129af733f9116ebc2dde717692edb903c01362c  tools/llvm/include/limits.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+a4127237aae09fe913b116b38322435480f67804346c82afd6125582c86c93a8  tools/llvm/include/malloc.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+43632de309ebb5ae469072694c468f38d59bf7848284201481e7f7af5a0304e7  tools/llvm/include/math.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+7521dd47ce6fdfcc78835777df803a42cb55d74d8f752a07f63543d0d8544856  tools/llvm/include/mcx.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+f2f0fbb3f1620104d786ad02a9237200f4adb2fdeca8fc3837dfb8bd620f5f29  tools/llvm/include/memoryapi.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+fc14c6402971196b5a99b41f692e5df57c51be3d1b2cdd5929fe4fc45e1e96d2  tools/llvm/include/minwinbase.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+bbccd2bae563e0ca22b1ad211bff8888e413ef6a682c5ca169181495dc1efdd1  tools/llvm/include/minwindef.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+f75cfd31d0cd6ed46f0c08c326456b0f95ac1c8f49be5e4f5aaa30e9be36f289  tools/llvm/include/namedpipeapi.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+6e39c4878b30d9506580f93ef43b731feb0ec0efe43411f2ccaa737ccc361580  tools/llvm/include/namespaceapi.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+d95242fc4eae4a97d0aa61c4d81446175e22e1d7b51977455fc29dcc19ffda05  tools/llvm/include/poppack.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+bb8b9fce499b2e933518b5d01e96451d61d59c47745b5f71ecc2ad8c7cf8c792  tools/llvm/include/processenv.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+fa2a3887fbae6c61ee3c20027101dbe71492c1c2d63ab178746b16777cff052b  tools/llvm/include/processthreadsapi.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+ebe984c6643c5d87aed34050e507ebd55920fcb63aa4270a62ec5854e84225e2  tools/llvm/include/processtopologyapi.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+ef46ce83d7eda7c82f7118eaa71ff1bc79b99dd7004265b83782c2f7c615ff99  tools/llvm/include/profileapi.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+80bd5dac3b0742a6acd176269a926ee8be8f816a347bc5adcd2cec3483ffa3d6  tools/llvm/include/psdk_inc/intrin-impl.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+c8bc57519f398399e1488bf8ececbba494d1a882120468d359a5c17ba471254f  tools/llvm/include/pshpack1.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+04e05cd030d0733af7bb73e8f131c3529cfd0039a3db9f13653aa099747a1668  tools/llvm/include/pshpack2.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+4c80237311c618ac06973beed050d8ad7eafb57e82687d7a2930298d1d1a6a16  tools/llvm/include/pshpack4.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+9cf381adfb94ef05d600bcc3eb45176f3bd35e9c3ae9257a63519e81b1dc082a  tools/llvm/include/pshpack8.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+baf7f0b4defb424fea5fe61b089a2fe5f51fb325dc1de013075ebbc49f7c8433  tools/llvm/include/realtimeapiset.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+64ed9dff523cf2f752b839e2b474bdea2fb1f80d6a906ee464e5c0aa6b2522ff  tools/llvm/include/reason.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+b6d14c7d536404c867fd9d6d770b7b6c7c03b1c24f15bcf32d6b5995c44c90c5  tools/llvm/include/sal.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+721d250bc5f9be501eb7abeeda06b86335a3504404ce149f9aa22f437b196481  tools/llvm/include/sdkddkver.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+f8887f607e198a8a342369df3b39326d32fb4f0b61a69d0c6277ec9f2ab3b3ba  tools/llvm/include/securityappcontainer.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+ac13375c52e5c3c03e4ea1639ddf490a47de72b5b6cf0b3dc2eee911d6540b4a  tools/llvm/include/securitybaseapi.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+e4ea6d270060a749f852297f10ac679794bccc0f21f563a5bb9bc756dbb7e9f4  tools/llvm/include/setjmp.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+78f21b8fb9d9c01b77faac38a2ead8da8276d4b993fc6acdce20e6ca035876de  tools/llvm/include/specstrings.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+09f6041cdc0f2f3325828a0e1bfb05e2fb4fb0a73cf715a3b6cb5315612c8c56  tools/llvm/include/stdarg.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+4edf2493df7965e54cbc1a09605e88591f124a441b90e5b4bf4f645febce77e6  tools/llvm/include/stddef.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+c778e7ad62294e6ef17c5be8ba51981157d8f9a89f387a1a147b7674b42f0afd  tools/llvm/include/stdint.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+47d9607fc18d0bf71477ac8f5a21c4fbcf4a8dbd2dc73ef7cf39d2ba45020a90  tools/llvm/include/stdio.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+b94002497f318c9b2576e1a34a27da7e194099171b21798c8ad86aae16f80f21  tools/llvm/include/stdlib.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+384058adc2ff005810ecb1eff2f3d23bd2610b494bbac6c67b4936b708690309  tools/llvm/include/stralign.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+c7eb9f552459018cdf48dba36d053ede1e5a8b86719d0c6302050124518c2f36  tools/llvm/include/string.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+79ecba44c1da1c1655fff4a2b0492be8358570b312075cb214e3a1031bd192c5  tools/llvm/include/stringapiset.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+f47fb669b60d0a6bb7f2c8e69bc334a0d1bc13b139aaee924f850686cba55ff3  tools/llvm/include/synchapi.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+de71bc2fda22481d40af17776a18aa6659b148821c81848271c933cf53800677  tools/llvm/include/sys/stat.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+2bff15ed809d7fcc854a72e26c470a494c90af52000a92fc6464a9a639e6eb0e  tools/llvm/include/sys/types.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+c7f9f86c9b6d20610c63897ba989145dbab70efda5d5c3eb0a48bf76e424c73a  tools/llvm/include/sysinfoapi.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+d646190945bb8d83c1e5e81c23b26385e627ffe80a31bc04ba097a40702e4272  tools/llvm/include/systemtopologyapi.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+29823b25610b29f0b8c26f0cc26ac3978b4d8f3512f673b58e3e63e3196479e9  tools/llvm/include/threadpoolapiset.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+836a0a1232e54d35b17fc8399417997c07b2915ee24e4681b6590c8e168b9cee  tools/llvm/include/threadpoollegacyapiset.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+b1416120535106dc6b18cdd57fd18727e4b83b969395cdef891d1be91aa1f0d4  tools/llvm/include/timezoneapi.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+45de223cae28747d634f3443855f029e1fd33c583fea6ebf8666887dfdb8d206  tools/llvm/include/tvout.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+720dabd964c7a97cb767c42477a9902ba3519a6b703001a4457d6d401816683c  tools/llvm/include/utilapiset.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+0f4aaa04915f32da5a62795d3566c049146685a1a21dd81f29f8f3a445b831f1  tools/llvm/include/vadefs.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+d10633815489972e3ef14b6901bcfd14751500646459feb971e7f3a09ebad8aa  tools/llvm/include/virtdisk.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+d464280e2f9036167ed7fb85d65b16326f30a169df2fae6b22d71b8449a54783  tools/llvm/include/wchar.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+bc1af0cbe80c348aacb66003698b4d56be37f05fd27eaf6f11fc981981242a51  tools/llvm/include/wctype.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+769d7bc65662aa4fad51fee23f988a81891546bd6f1625855b5e39bcc30a6fc7  tools/llvm/include/winapifamily.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+7411a4ab722bf6adababc4de951c68f943ac769f45ed4a03aa834988eaff687e  tools/llvm/include/winbase.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+e2641c9a99824aebb60f229d9c72ee8aee6b9362f4aa2aa34d7adcd9f8a55a05  tools/llvm/include/wincon.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+ee89978422edadcd80e1003d36d816eec02a779d2e153d8af3884b3f126387c9  tools/llvm/include/wincontypes.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+1772c5be23507afef7af3c2d4953cd0dc9a03d41cdfa0d111f912e4d94444ace  tools/llvm/include/windef.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+27989fe84a308dcc876b5860fafe797030b0b68421ef10da814bc867e3f5e549  tools/llvm/include/windows.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+348689c29c78e5645f7801b5ddef38bc0de62052d40d9aaf4e499854a5e0e526  tools/llvm/include/winerror.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+db2faa700bab930bab000bf1ed6282abbacda608c8c9140f60cacca0ffe6aaac  tools/llvm/include/wingdi.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+a2a041eba3b196e7fc19753e620f744dd5b0768c2a521a0181da29b0ab632f5d  tools/llvm/include/winnetwk.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+a7f158bd63d927a94981bc81fac59faaf2b7f91fb508f6cde1489e8cd2dad43b  tools/llvm/include/winnls.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+469e8710a60ec456addbfc81450e035cb9c107425036293be0a9e4be039f6d78  tools/llvm/include/winnt.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+b65b912c21f6a7783be7569e17a8ff3cd439cdbd4a7135623a4230122cd45f86  tools/llvm/include/winreg.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+297574f67a1e7fd91d283f72cc9676a682e8ffb39d2dad517c98251b546375c7  tools/llvm/include/winsvc.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+39454012fc68ac9c617959d03a85eb926887622b1e9fff598b7942e7003f82d7  tools/llvm/include/winuser.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+f352a16ce18f84a64dfab645955af9e1e0e35df7ad2dc2243dd95c5ea9fb19b9  tools/llvm/include/winver.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+672fc130465bbe68e062ef540f448516c3c35a54a99ce3be49694aaa0f4009a6  tools/llvm/include/wnnc.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+d662cba544b4d4b36de3cd6ffdd580e80315193bbbbf783c505cbcd4a7f3df1a  tools/llvm/include/wow64apiset.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+bde8d423099e3bba501018bdde141cf2edea549ba528733d43dc534694181935  tools/llvm/lib/clang/23/include/__float_float.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+7ee2302b023d41fd787a326059980800594c6e2cbac134b3167947d0025a72d7  tools/llvm/lib/clang/23/include/__float_header_macro.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+544272ca97c2ba51fd362d5f35c8d7287e57001e9a8f29d51896b82be253ef72  tools/llvm/lib/clang/23/include/__float_infinity_nan.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+feca975bfdfb254d17458a8e3d51f8ad6d9bdc9fd6287727f0f8b2fb81fcb0b0  tools/llvm/lib/clang/23/include/__stdarg___gnuc_va_list.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+f0a8d3c963338173f2d57b2cbc209dde38c90536107b15eb0cf78166d4caee1f  tools/llvm/lib/clang/23/include/__stdarg___va_copy.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+7b3fbcc442af2508f36bb2dc98d9ad2b8a1f5c0f5333394fb2159c8bd5ecd5b8  tools/llvm/lib/clang/23/include/__stdarg_header_macro.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+274c75a1db86f649439aa3bcc1dead4170725e6f803925c3fc38a2e93307afdc  tools/llvm/lib/clang/23/include/__stdarg_va_arg.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+bb195f56cb08d4cee6a60bd9f62f34466e8ac4f89f6fed043b044cb2f7ead010  tools/llvm/lib/clang/23/include/__stdarg_va_copy.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+81c3055f7033e26e7f53705653bc9d69b5202f25c2692e03b3a4f77ff44a7d76  tools/llvm/lib/clang/23/include/__stdarg_va_list.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+4cf46e8fbb809df048eecbbd63686fa741da27afa8db4245bd1f61c1fb1611dc  tools/llvm/lib/clang/23/include/__stddef_header_macro.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+3c1e4de47f4f06b35e2c5890d670052e84f716760505ff51b022fc8b21a9400f  tools/llvm/lib/clang/23/include/__stddef_max_align_t.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+b1d71b08563ab3d2c22a1e4f8ddf4d9a1111c89e9404b859a45c307e8ebc6c69  tools/llvm/lib/clang/23/include/__stddef_null.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+898b4465c5d3040d27e760e82983a751b1b0cae23ba280b18a1b81451841f9eb  tools/llvm/lib/clang/23/include/__stddef_nullptr_t.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+e5f0f4ff8ff5fc6a1cc8b535f5065f1728eadd2bf1e1401f021f803ec7b4222f  tools/llvm/lib/clang/23/include/__stddef_offsetof.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+b4178a57f3711b7013cba747a72a2f178c29fa9364e77d75b2159754072ced43  tools/llvm/lib/clang/23/include/__stddef_ptrdiff_t.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+d86ddc0238da09b385846ebef814ffc50a44e40cf85d4e3793f485952b7e73ad  tools/llvm/lib/clang/23/include/__stddef_size_t.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+1900d4998aef3698b06399ed686db0c21e26509b08638a25734fb97ae89b1001  tools/llvm/lib/clang/23/include/__stddef_wchar_t.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+f2ededa38c5454397242aceaefa65b42b292a1b3cc258e7ca6e216f146e51f0d  tools/llvm/lib/clang/23/include/__stddef_wint_t.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+c72344a1e5874d3af7049ecdccae91304cc5c2b619776947434e49904f5f03a1  tools/llvm/lib/clang/23/include/__wmmintrin_aes.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+0492aed7e0731e9d5d83bca76ef338223d3ae9c89d38f7600b7294465b6ebfdc  tools/llvm/lib/clang/23/include/__wmmintrin_pclmul.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+7a0a9ab238134ffeb5b05fe55dfd34daf00e372fc091761dbcaa07c4db044330  tools/llvm/lib/clang/23/include/adcintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+760d3d2d4fe278dd7e044a21bb60fdce73d7f1de2f896446c258bda0d78639b6  tools/llvm/lib/clang/23/include/adxintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+4d5751058e2630a390ce53cbc8d360d794ca71acbf49eb85f177313c884dc2a6  tools/llvm/lib/clang/23/include/ammintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+e2c26602264dbb4d986aecb218ef83f38146b37f4db1d67caba8a63831ee00fe  tools/llvm/lib/clang/23/include/amxavx512intrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+854a29cd9aedf345c308f171a0680d039f386763ea9558e3723d31cf6a63ea78  tools/llvm/lib/clang/23/include/amxcomplexintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+018df703a69c14621c56bf3af142a607fcd30fd25e295bd71ace5e9728cbe0c9  tools/llvm/lib/clang/23/include/amxfp16intrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+7d4f7e3fd5bcf9f131fca2ef14935f894bdc9fa25dc042608f1cb1c3e3e03c46  tools/llvm/lib/clang/23/include/amxfp8intrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+9a8c31c7d3ca931b14473f8f63223bddc175a1a6f47638ca8bc8efc4f3175286  tools/llvm/lib/clang/23/include/amxintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+ffa67cf3cacdcbcbb35864a8bfac382ae7e107b5f2fbc489ffd2899e761bf23a  tools/llvm/lib/clang/23/include/amxmovrsintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+c3bfbf68f84861b2ef67cb4a154b7882bc1b968ea17bb055b4908d11d64355aa  tools/llvm/lib/clang/23/include/avx10_2_512bf16intrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+910acdec723fe34139460488db629e61899b9e3396ce44bb4c45522ca081dd8c  tools/llvm/lib/clang/23/include/avx10_2_512convertintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+880ff7030ed9697dc3aabc10c20a19ad8a2913d801ceee65e1ec98b2f6a5c23a  tools/llvm/lib/clang/23/include/avx10_2_512minmaxintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+fdda2e6dae76e9f31c2aa96268dc7a3df3099e9685d052ecac008786e8c20c49  tools/llvm/lib/clang/23/include/avx10_2_512niintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+407a200eab44f68521e636731b9c60d88571f689af033b6251aebb060c125b3b  tools/llvm/lib/clang/23/include/avx10_2_512satcvtdsintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+48da2c9ecc5da4b6e45b477eb0bc5610a0e83dbaf898645930b6cdf7d8019fd8  tools/llvm/lib/clang/23/include/avx10_2_512satcvtintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+930cb095842ee86c7a8c28529725657395b5a21fe7de7a5dfdf28fe53becbdf1  tools/llvm/lib/clang/23/include/avx10_2bf16intrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+80b4fb17b526faf764cbab8fc63e916f8ff88228e3d8e7b162660a4d9b0ae4b8  tools/llvm/lib/clang/23/include/avx10_2convertintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+c059458894d9805bd0a0da75abf0f1c75236f890493943e71afcd3c5adb470c6  tools/llvm/lib/clang/23/include/avx10_2copyintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+f6903a72fb092aaca3e70789716319011bcd7af08bc9a11c003013b7f35c99aa  tools/llvm/lib/clang/23/include/avx10_2minmaxintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+e34fb0de0ae71437816c94b43a8eb1074ae05cad17ea3c4915efb4a2a1e59d91  tools/llvm/lib/clang/23/include/avx10_2niintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+72ff874496106d3d75fd26e2507f4fb48d202a7dbd4e92e7c8a84bc0ce9c5307  tools/llvm/lib/clang/23/include/avx10_2satcvtdsintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+2c5fd665f81bae335372b5a968b7dcd2ca2ef66af778a1a40e42242e943c9374  tools/llvm/lib/clang/23/include/avx10_2satcvtintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+4952d57feb46ba14e813228e1a937ea2b0109758eca30d8c2ff286926d8ff9ae  tools/llvm/lib/clang/23/include/avx2intrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+3e6be1d9965875aceba6dab21c6b782702edcffcb4168e379098806c16b5ddfd  tools/llvm/lib/clang/23/include/avx512bf16intrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+ac4564bab0e8f1bbbf758763f75593f83e1fa9cdebbc8a9ce8832d880a7ed53b  tools/llvm/lib/clang/23/include/avx512bitalgintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+b441f33ce364e022acd60b823158a010f4ea5af8e0b3212ad3e0eff471db66a7  tools/llvm/lib/clang/23/include/avx512bmmintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+31575025e9d27f73331ccfb31a82388e224f974f132069f4095b8ef4417bf248  tools/llvm/lib/clang/23/include/avx512bmmvlintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+79f6a86fd8e2bb76c3165117d5557b7f48d8fe2bb3e1dc0d1ca98d41862a7e45  tools/llvm/lib/clang/23/include/avx512bwintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+02d96dc57a9709ba35c0ee30df0914b88058ded21cdb96681cd7459492df9466  tools/llvm/lib/clang/23/include/avx512cdintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+426a883a6eb937cca46dc48ff33c398a2f1f2e0becf1360e290cac5d04194270  tools/llvm/lib/clang/23/include/avx512dqintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+66410d25b889ae10f474d3a0280b5e548967b65bcf131c64be07cf5409b3c564  tools/llvm/lib/clang/23/include/avx512fintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+8388f7f001059d5bf3ce825e8a6f5a24101eeebf238c8eb340355b35509738a6  tools/llvm/lib/clang/23/include/avx512fp16intrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+1fad43d75be37bf73179b30e919a418b7dce3d5c480c47aa49b22076e8df4d94  tools/llvm/lib/clang/23/include/avx512ifmaintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+d41a965e108c8a394c2da6edfbf46f76eccdae71c66f77a2f5e7bc9fe999a503  tools/llvm/lib/clang/23/include/avx512ifmavlintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+ff1d3e35c568498797acc08a0512c06b82b4c89759eec9e52b8342f2004bfad5  tools/llvm/lib/clang/23/include/avx512vbmi2intrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+25ba7ee0a739ffae91b3979d0fac305d98c305a63af4b04e0663d3ed49c52459  tools/llvm/lib/clang/23/include/avx512vbmiintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+5e3eae133fe069238233fed1731d7ad7aebc095be1e554e0a00e7435381698f4  tools/llvm/lib/clang/23/include/avx512vbmivlintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+1387f0f22738e78c2693b2fb057b86cd90bb65ec12dc3dd61fd13c791759f4f2  tools/llvm/lib/clang/23/include/avx512vlbf16intrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+4aff5d1d7a7f60e29c2630e9cf39da520d7bfb3b6cdfd4cb84dbb7af11d1aeff  tools/llvm/lib/clang/23/include/avx512vlbitalgintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+8e7173520ad4f4ee54c2754a007b50a4251013fc7afe022b86b94f95af9c91a1  tools/llvm/lib/clang/23/include/avx512vlbwintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+ca47bf09ade30af525e4ecb46edd77b72a0af3b1fce2182442f62e5218080e0f  tools/llvm/lib/clang/23/include/avx512vlcdintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+f161c5f0f746eaaefb33d25d12f3e956d86e5195095d21095b8e63e80d761cd1  tools/llvm/lib/clang/23/include/avx512vldqintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+e05447f9ba152d49b9dd35a0bbe696a18d37d397a1e1f7222a56ec1636024af2  tools/llvm/lib/clang/23/include/avx512vlfp16intrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+031f876a433150105ad3ab6c5e4305afbf283b0ad2aef94681b380e3938ff49d  tools/llvm/lib/clang/23/include/avx512vlintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+d89a12bf2ca64a6c6167bfb88ae92912a463de41a45819fd30b91be0945fd0d7  tools/llvm/lib/clang/23/include/avx512vlvbmi2intrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+d8fe36d7880dfcbc8d786045cdca9e00686aef6e5204c741495d3640d79b3dcf  tools/llvm/lib/clang/23/include/avx512vlvnniintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+e77120a208b5f85eb2701bdebdd703d2782775fa1d75189abd35d36a91968f59  tools/llvm/lib/clang/23/include/avx512vlvp2intersectintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+7bd983f429ae04fa8a541552e5d1aaa211eef0ee95ea33db0b9cc846483f5287  tools/llvm/lib/clang/23/include/avx512vnniintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+30089095a6e9825c4d6125e18d2ce7e7e932eab876d2e35567b9a86c1b3c37fe  tools/llvm/lib/clang/23/include/avx512vp2intersectintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+93a4e644e0f8db33e9fb17e0a0ca497b34fe68ab203fc3fb523ff10b338c58bd  tools/llvm/lib/clang/23/include/avx512vpopcntdqintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+03fe20eec3752af25baf53ed3ccadf5846e18785422f2efdfec7f8750eef1e01  tools/llvm/lib/clang/23/include/avx512vpopcntdqvlintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+afb6d0306977a6bbe5a7dbba1cf18e23e0f722e0e1645c0b986a9a0e19bcb2c8  tools/llvm/lib/clang/23/include/avxifmaintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+ab7059ee974b0562da679c896524e8bcba785efdb74748836fc5c792723c040b  tools/llvm/lib/clang/23/include/avxintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+05482a9fb775e9595b1bdcc0b822cde959296b6cdaf57d116d716df6a118c91a  tools/llvm/lib/clang/23/include/avxneconvertintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+f9b14ef0020cf6ad04c91eaaab12ac9f57af69627564388cb3ec58f3c1a477f1  tools/llvm/lib/clang/23/include/avxvnniint16intrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+b9b817bb4b8ae26361fe1ffdee487e71f2cac4d768b14eca3bd5a87f0cc7e486  tools/llvm/lib/clang/23/include/avxvnniint8intrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+6dd83a9ffa1a5391b8def9e15a95554fd0f34638a048ea2b6a10ef07767a9d09  tools/llvm/lib/clang/23/include/avxvnniintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+fffd85faacca202b9539176a120cd5ca5ec9bafe91ebd234ad42eec4eb1dbcea  tools/llvm/lib/clang/23/include/bmi2intrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+ece0810feecd8eb0aa9a778db13d50c3d14b60d3320768ff87695ff51e3094f8  tools/llvm/lib/clang/23/include/bmiintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+ec1203e06e12b4a21944443330eab3a968b1048d429470c4ee0236b7ddfa39e7  tools/llvm/lib/clang/23/include/cetintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+bc5d9530ed13a5fc22ddc26f72f695d225053462bf06783a95a3532e0fcebe0c  tools/llvm/lib/clang/23/include/cldemoteintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+930b1feb5f02450e0f75228cdaaf380f18557fee8ea64d7d8dd7268edfb50656  tools/llvm/lib/clang/23/include/clflushoptintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+c014c43c1fc700e529fa5f0df8504af8c03bf21609ded625526ada7a1833ca08  tools/llvm/lib/clang/23/include/clwbintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+3ae5138554f982a100b937124ec5bb914620e1a4dfd9e57fc89689428d5bb100  tools/llvm/lib/clang/23/include/clzerointrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+223b48bdd9e567ed17b377040b81663d3baf7fa077676d49cf3f598fc7ebf825  tools/llvm/lib/clang/23/include/cmpccxaddintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+866fa17738fde0dbad76c534194af23e6939b67f9fd13964532b003faedd1806  tools/llvm/lib/clang/23/include/crc32intrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+c3d78485793a4e7d8976c74e0cf55712c110ce9c518a22ccabff356688f13db0  tools/llvm/lib/clang/23/include/emmintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+024a79176d11b3646aa6d3648c61cead39086228178ed1138990bd861c0818f5  tools/llvm/lib/clang/23/include/enqcmdintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+c53616e6fa129b54fc65fa22655657b9536f2c333ce2e1deff70087486e2bd66  tools/llvm/lib/clang/23/include/f16cintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+0242ed0a0c17fb6c24ef6953c51d02d28eadb067dfa41d7ef59fe230caee3a10  tools/llvm/lib/clang/23/include/float.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+888c46bf82408db7d08387d8b7d4c224e10f7bc21909a8df8650ad41c95f4c13  tools/llvm/lib/clang/23/include/fma4intrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+e3fd6499b8d3f62b8bc7aca5c1847ac093093779c0bbf2b2707d37e8212b2b59  tools/llvm/lib/clang/23/include/fmaintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+892f1f63664e34c69497333eae7495f217db9ad0b4975d13c4967faec481ce04  tools/llvm/lib/clang/23/include/fxsrintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+9eee1ec91ccac2ec75847ad8736236b26ca28e3a838c93ce2c80ada7055b2ce2  tools/llvm/lib/clang/23/include/gfniintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+ea5012c0fe5e8818863fb65104783772f21dd278f5b4880e98451bb5d70f550a  tools/llvm/lib/clang/23/include/hresetintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+ab2cf5dda79d4fc65346ec85c5d776153440f7bc538386d419e0e0be230ac9e4  tools/llvm/lib/clang/23/include/ia32intrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+33f85622617bfb8264bf5207f7961b5c40af9f25d96a81b6f1b8c918ac1afaf5  tools/llvm/lib/clang/23/include/immintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+70f32ed90521d7135aa2b96e6fef366e9793ad99caf6fb5e0ec188be1fa6b7ed  tools/llvm/lib/clang/23/include/invpcidintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+e0696fb307ea0944dd7cef129ccc83c230edf38d60bed826b8a1a8cecf82fb3c  tools/llvm/lib/clang/23/include/keylockerintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+6b59cc1b6f86c901bf41ce942b8434530e852eb16e79e6e9287f89441f71efca  tools/llvm/lib/clang/23/include/limits.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+485b84552e9163bd7362e6353d5b2a5a3bce9c45d385d0c3224ad1ec543e790c  tools/llvm/lib/clang/23/include/lwpintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+1f539282621ac8edc624dff2b698e4375a535178e1f26c64a29d9f2522caaa16  tools/llvm/lib/clang/23/include/lzcntintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+5cd8a3d288d469c9e5a2fc8a8ee624f50889dbcd06dea1262ef7aaf510a204af  tools/llvm/lib/clang/23/include/mm_malloc.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+188c4fef899ce08f30f0bebb50c27cf7da3142aba7bd6781a3c89032dbcca680  tools/llvm/lib/clang/23/include/mmintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+ae4691076535aefa2a2c465e13e3873d29e1dcf7a6d12faf5f631a54ae7c77f8  tools/llvm/lib/clang/23/include/movdirintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+2600bfdf3a553d23d4429eede13eb1e51a5a3533fd4c4af1194d83a95b3dbb46  tools/llvm/lib/clang/23/include/movrs_avx10_2_512intrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+041cb2db5914c9b2b42dfc4cde078ef77725d57d94c177cce7e63f30f41ce633  tools/llvm/lib/clang/23/include/movrs_avx10_2intrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+f8a52dbef1e07264523a12bea5f4295f2a028b246b97c0c4a1ca91ac58b72125  tools/llvm/lib/clang/23/include/movrsintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+e7dc6d77422aa1fcd6f26126dd98f6a88b2ff506ed75fd1538cc4b2aaf33ef8d  tools/llvm/lib/clang/23/include/mwaitxintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+c8090603fa18cca9af372a25de032695bc782e6480520a9da880907dc7f31679  tools/llvm/lib/clang/23/include/pconfigintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+d103441f018b003a07117ad8ae662294cb59c9b457196d85d8ac4287f1c0d01b  tools/llvm/lib/clang/23/include/pkuintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+8c9a708d4e89092143accd2f385cfabb80980f746c911f3a9b09eb6493e70c4f  tools/llvm/lib/clang/23/include/pmmintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+c10c93f79d0d2b61e9fa2340560c6bd331c7d977f9543d431e3756861e1ef8de  tools/llvm/lib/clang/23/include/popcntintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+8dec1f9509fd459fc4d51bf5183e2672a7a3497681b322a36e78379c7e371af0  tools/llvm/lib/clang/23/include/prfchiintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+687f28454b833d9924b08a38b09710dc0c21e0b6ebab62ac3f7709159815c203  tools/llvm/lib/clang/23/include/prfchwintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+549e44eef926d5bb1333c87d32d977270649a8fd7c7161093db600e472d23039  tools/llvm/lib/clang/23/include/ptwriteintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+fcc60ade967bf5152675de42f9f48fe5b17b40ff432ab993159119ba2038c5e5  tools/llvm/lib/clang/23/include/raointintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+6d0b9af132bfbbc72f6a3821b9eedbbb7457fc43cd94ad73c08d1de72ed8b7f3  tools/llvm/lib/clang/23/include/rdpruintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+d936c47a6fd689a47acb819dd28ba4ad779e667116ae5002c1e06149c0804b14  tools/llvm/lib/clang/23/include/rdseedintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+18fe263a76ad5970e47d2e8b9b5c99a4370f1a4f7258e2e197c4c8fab0cb2123  tools/llvm/lib/clang/23/include/rtmintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+dd29ae159d83161dd61d6bfcd6a7a37aa3f5930f814e8d12bf15ae131a0c6ac6  tools/llvm/lib/clang/23/include/serializeintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+0e8dc78c7311b9dda1499587ac5eaa3e1c485b9c7df0fc54225b8425db5ae964  tools/llvm/lib/clang/23/include/sgxintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+094f1882a68f1511fec3d1145aef332ce75086cf194101dd5049e143ff771de0  tools/llvm/lib/clang/23/include/sha512intrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+1a87fd31fd1247db417a8fc08929791b26fd45347871d8c3333f38a883ea4378  tools/llvm/lib/clang/23/include/shaintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+66680c0998f322f5ae97157dd422a735bcf32363fe382076d43cd669b3361d0c  tools/llvm/lib/clang/23/include/sm3intrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+f6197faa9615bdc374cf2633571a023562a7573a9585831aad6a00a45cfdb11f  tools/llvm/lib/clang/23/include/sm4evexintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+1a56d69f3c2fdadbf81c67b6cf7b36efc3892777d7c64d55bacdfb31b21aa5e6  tools/llvm/lib/clang/23/include/sm4intrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+800fa20e8ce6a27cf853317952567142b3347e0b7a30db1b3ab299c38184f34c  tools/llvm/lib/clang/23/include/smmintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+ce6e43d79dc89b50208ecf259b1ffd519f5a78cd3a2c7fcaac6386f376b89fef  tools/llvm/lib/clang/23/include/stdarg.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+48655faf4ebd4ca0af26a1ee8e3e16f8dc68385c9cd550ffb3629320681305b3  tools/llvm/lib/clang/23/include/stdbool.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+b3e62a046ddf28d09eedebe6eb9461cb7060e47cad2c69964b222c4eea10347e  tools/llvm/lib/clang/23/include/stddef.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+5e0ab094f39830fafd0ecde083d329c423378ff325142a52700b17773977f6c3  tools/llvm/lib/clang/23/include/stdint.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+5dbc7e08c1eb24436182fb9b2bf9bb157f944a20c3b88f4d975af12b7c02fb11  tools/llvm/lib/clang/23/include/tbmintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+e5e01417daf19a741d918aa2e077f7facbb902a1d6d5f3a35bec5639652b7b54  tools/llvm/lib/clang/23/include/tmmintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+c833bd7383b431a0b1bf65c864deef445a25fb7db2c924b4b83272957f2ceb51  tools/llvm/lib/clang/23/include/tsxldtrkintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+d34ec074087d3b827cdff359c4ce646f3563a94f335fab6ece28970e448d4bdb  tools/llvm/lib/clang/23/include/uintrintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+03c169539a584284e2eabb5230f98bdf7e85772a41f7d6e93fef11485499da32  tools/llvm/lib/clang/23/include/usermsrintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+e338a8bbdbc40a9662d76a0a395313cf17a9541a0fadf3cf8bfa6ee6fa3db4ec  tools/llvm/lib/clang/23/include/vadefs.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+838f2a629b66f85ec19f99709e96e354fa84c387de742f2f34a16a683a2d3470  tools/llvm/lib/clang/23/include/vaesintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+db240ad56ccfc14a7e29862b50c1214b1be5666cccecde1401d28afe075a606f  tools/llvm/lib/clang/23/include/vpclmulqdqintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+8b036e6a2c20dca74fbc38b898dc32a36dc46bdb4c0a5a71d691096ca04f6ca3  tools/llvm/lib/clang/23/include/waitpkgintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+e22b8221209e1aeed8de50e81c6bfe84b378a8b92bdf018aea601bf1d3c4ac22  tools/llvm/lib/clang/23/include/wbnoinvdintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+eb4f03593063aa1c27cc306474814e3c3caeb6644379415e1104d299288a3231  tools/llvm/lib/clang/23/include/wmmintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+52d2524cb4e360b80125e224e1393e87e15ed1cbb5b304ccabbfb17fdadfcc93  tools/llvm/lib/clang/23/include/x86gprintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+bb90a00978252c2c0777bf29cfa313bd6d915d6d62740beba327e42b5a93ad79  tools/llvm/lib/clang/23/include/x86intrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+d075f9790bc9dfd2712f4c3ac1f3079f068af5fc68f13ab49b4dfd3762ca0293  tools/llvm/lib/clang/23/include/xmmintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+30f118ac13831a83f6329695f68882e817a8d8f9acac9d62ece262077b75d9de  tools/llvm/lib/clang/23/include/xopintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+b3d0b240cd59068ba5dd40f79a921e727815f0722d07051ec01aae09b91c4ac8  tools/llvm/lib/clang/23/include/xsavecintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+bb5b08b5b929d0a34b88230c7f5633071a05d17f0680332a30c4e1b607c3c164  tools/llvm/lib/clang/23/include/xsaveintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+3dee1885dff4d101804c273d87f98cdf37a5e0975d936a3683ffbe1d10ffda7e  tools/llvm/lib/clang/23/include/xsaveoptintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+cf3692a69c4c96e0b4c0d291c6aa09cba851dff1d82f8b266d08fee7bdeaa5ea  tools/llvm/lib/clang/23/include/xsavesintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+05e7c974641109d1214f9016c3939787e2912e6990fd20bf5886fcca4c40e699  tools/llvm/lib/clang/23/include/xtestintrin.h	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+6e704ccb52db1994fe4d8df72cfb7c6664556002156b6f16c459a9b4a92f2061  tools/llvm/lib/clang/23/lib/windows/libclang_rt.builtins-x86_64.a	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+bf507c3b4d50ad794b11dac71f81eb0acab8ff0b460059e00c748f325484474f  tools/llvm/x86_64-w64-mingw32/lib/crtbegin.o	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+917a3d48539586a6f1e53660789c1a6be30450d9964e8311ad7125c8b4627513  tools/llvm/x86_64-w64-mingw32/lib/crtend.o	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+3c2e060fdb95e54e6f71d45e5b67e1c73e354d54aab58cc64ce2430844fa3ec8  tools/llvm/x86_64-w64-mingw32/lib/dllcrt2.o	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+25af7787cd9a365f6485900f0f39ce42b40e90561e41843e3e13cb77a5273270  tools/llvm/x86_64-w64-mingw32/lib/libadvapi32.a	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+b680c0eb8d2586d69e3483ee902eeaccff5f090ca829bb70130323cee762186d  tools/llvm/x86_64-w64-mingw32/lib/libc++.a	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+8456dab9d9262b5d50359da732fd7b82c80bf213bada3bc0c6e9d30b04a93d43  tools/llvm/x86_64-w64-mingw32/lib/libkernel32.a	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+bb81cb1f37adecf89bd27932ba5f032c9a4cb2eb6e81c2aaee7131ed7c53edce  tools/llvm/x86_64-w64-mingw32/lib/libmingw32.a	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+4d94cfb6b6ce4796abf7be6a3a215a7544a0a13f9221025afb2bfa157d8e7c70  tools/llvm/x86_64-w64-mingw32/lib/libmingwex.a	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+35f15248b40f8be91f262c62055c3d502e636671367d57b0916741c48324d20d  tools/llvm/x86_64-w64-mingw32/lib/libmoldname.a	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+55e5a0ed31e0664e8e9076466b98255b531d4adcb117ff84bbaae6dfcc6d2e0e  tools/llvm/x86_64-w64-mingw32/lib/libmsvcrt.a	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+c4fb21a0f0afc9a70e0ad52be7392b7096dd05e04867e0184e8f4932cd6542f3  tools/llvm/x86_64-w64-mingw32/lib/libshell32.a	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+55e5a0ed31e0664e8e9076466b98255b531d4adcb117ff84bbaae6dfcc6d2e0e  tools/llvm/x86_64-w64-mingw32/lib/libucrt.a	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+deac298170a7fd32b0421244143f76f87fc2520c0574510a78c863695ca181d8  tools/llvm/x86_64-w64-mingw32/lib/libunwind.a	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+f0362d35e12a3dfe4a4566f3672739ea1fb5523770b2993f0bc56e23e8744b5a  tools/llvm/x86_64-w64-mingw32/lib/libunwind.dll.a	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+6b2bea0a02e6a95bcbb684ff4ede16a4a51c8bd0a55e7e15b81255c4467190bb  tools/llvm/x86_64-w64-mingw32/lib/libuser32.a	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+077a521ed7b8f5b3021401a94812f1e425dc8c9fdafaf29f17a07e26241f88bc  tools/llvm/x86_64-w64-mingw32/lib/libuuid.a	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+5b3e89ef81fc68a3a0352c2040326539618228f4522ce9f36937d82d3805b8c8  tools/llvm/x86_64-w64-mingw32/lib/libversion.a	Apache-2.0-with-LLVM-exception AND MinGW-w64-runtime
+e502c6b880ff58d614901495a9009c136539cd0b1e2a2abb8fc00b934c203419  tools/python/LICENSE.txt	PSF-2.0
+c77de90cad749087a0c5dc5e19d78d24f6ef44e7e5ac19b8420cfc0cea62395d  tools/python/_asyncio.pyd	PSF-2.0
+65f610646d10d5babea080e060d244b546ec52c54012e5e937dc72dcc2e2e7bc  tools/python/_bz2.pyd	PSF-2.0
+0e56107a891100535f2da79d85a5ae65ff1227b4765bd108f8593ac1a1110d81  tools/python/_ctypes.pyd	PSF-2.0
+03d233dbace599168eaffec823de6ed7beec8c2a4ebfe9b8a3d8e042a59af3ba  tools/python/_hashlib.pyd	PSF-2.0
+e3deecc1f59a3b811c608861decd84de1e8df8bafd5e2b39188861318c5a38cf  tools/python/_lzma.pyd	PSF-2.0
+662126ff80c3a1b4cedf74074029c12ae4743e6d3b37376e39ac70aacb7d4d3c  tools/python/_overlapped.pyd	PSF-2.0
+48e76e0ad63f6932b4a77b5819f41c1e7595636ca8d9e824f0943a14b8bb5035  tools/python/_queue.pyd	PSF-2.0
+3efa4636cf9e350856f6927d67a4c2564bf9bd2758a00bbf17d3aece5b60016d  tools/python/_socket.pyd	PSF-2.0
+0bc527d2dbc50009f43b2ed5d5982c4f63f4b647647ffa9eda612dcda80f6040  tools/python/_ssl.pyd	PSF-2.0
+a980f1e7a29842bd946863fc2693fbeb555a9dc0f9e1630dfed9a2fcdef3ece2  tools/python/_wmi.pyd	PSF-2.0
+404bd0cb0137ffb797258f844f53e5273f9b6d5781a1a359a2880411f49a4f30  tools/python/capstone-5.0.6.dist-info/LICENSE.TXT	BSD-3-Clause
+4a3734fe2261b5df032b06e0a6d5464996f10663d995a6a889959f1e73bce57e  tools/python/capstone-5.0.6.dist-info/METADATA	BSD-3-Clause
+609160441aef78eb0b372917895bc6ee1e0f3f893b02e3dda6ee74fe369af318  tools/python/capstone-5.0.6.dist-info/RECORD	BSD-3-Clause
+12c7ea844d2a77a59f56cf39fe03c93159e7c23b1ebde15499e7b0d0905ece89  tools/python/capstone-5.0.6.dist-info/WHEEL	BSD-3-Clause
+56c1f96e71b2e141ae32eee253f90d7a19cb2d9be56d940a76af5b90617100a2  tools/python/capstone-5.0.6.dist-info/top_level.txt	BSD-3-Clause
+6bc741ee656f346900fe808c272e10efd98f974e6767f560a2ed1d449aa63973  tools/python/capstone/__init__.py	BSD-3-Clause
+00ea7442a1496d84aca469bfa3542290eafe22898b5be0dece9294865b9508ba  tools/python/capstone/arm.py	BSD-3-Clause
+834979e887315fae9a447698502f6866c246cb99b65c84b8b6fdef8087181284  tools/python/capstone/arm64.py	BSD-3-Clause
+f358d461b1f45a8d91d8e308ca82e5b35c5d2e5c135d8ed07d8cdc86456a5418  tools/python/capstone/arm64_const.py	BSD-3-Clause
+1b00d7b48be4b72b730272486d4fd2057cb8019e67f1bd145bcabb1b988d1c67  tools/python/capstone/arm_const.py	BSD-3-Clause
+f879595fbc413bfa74600b4cbaa7a2cdd7200b2f92e718ad31fb36844e7c0f9d  tools/python/capstone/bpf.py	BSD-3-Clause
+070717e28a68ee7e1e8b29cb9a299f5e462be81d9ad6c83dccce5f771fe22e7e  tools/python/capstone/bpf_const.py	BSD-3-Clause
+29f35d3953b2eeb976e02af3cdbf3a78066d4d5a750588da0672e48bc5aa0385  tools/python/capstone/evm.py	BSD-3-Clause
+b3a60498c0ac455098d884574829875deb83a4176a052480249a9d3e93f42b6d  tools/python/capstone/evm_const.py	BSD-3-Clause
+651096794b3c3c2a1df24345e22844a0311fca56a4f74ea1cfa29107983760e1  tools/python/capstone/lib/capstone.dll	BSD-3-Clause
+24d56b8f6e9c12d73f830f26de36d02461e4d73a3091943e6c90884181efe41d  tools/python/capstone/m680x.py	BSD-3-Clause
+a8ceebe6e6213da834406e7a56c1f808fad554c5ed85a986b0ef8647db3718da  tools/python/capstone/m680x_const.py	BSD-3-Clause
+0567bf26e32a274b086d296fdcc078dcbda2c66280f941e5986b30eecc647bc8  tools/python/capstone/m68k.py	BSD-3-Clause
+79de0ea42977ad2875fd73a34ddb55fc2ace58dac45b0ee8aff0ae138c7a8faa  tools/python/capstone/m68k_const.py	BSD-3-Clause
+c23b6e5d5df2be6f728dda2da2a8f805d4d1500e383aebf555da1fa9650639e8  tools/python/capstone/mips.py	BSD-3-Clause
+80a325c59a8a88918d1ebc55268e07461841ddde50d034a545d31cdf44668324  tools/python/capstone/mips_const.py	BSD-3-Clause
+f9b525569fcae4768ac4b2230a46468a571e934717f14d52910e243d0b279e9a  tools/python/capstone/mos65xx.py	BSD-3-Clause
+22762e23dec6d011f75068cac995f4c05f6cf5c93c207502eeb11d0cd4a136f3  tools/python/capstone/mos65xx_const.py	BSD-3-Clause
+1ee21161d21902744379624d87048138272a99c6bd98623256baa065038bf03d  tools/python/capstone/ppc.py	BSD-3-Clause
+4284db74b7db3a0e3eda043970096c047df81d9b0a81c13b3b5b70ca623d4b0b  tools/python/capstone/ppc_const.py	BSD-3-Clause
+c40beee7bd99d3f1cc329203020def06140a786d17e2ec963feefb12e0c8e872  tools/python/capstone/riscv.py	BSD-3-Clause
+6ac81243404207d74b3190c37180b6353a001191c7df5d04fd25f89b624abdd1  tools/python/capstone/riscv_const.py	BSD-3-Clause
+d50212075a918e94b41f1e67f838a3b70bc44d19941f33b6d502e5359c967592  tools/python/capstone/sh.py	BSD-3-Clause
+a19a1837892a0eaa9bc3e5cd3638625471d705a35b08aa26994ad108928125be  tools/python/capstone/sh_const.py	BSD-3-Clause
+389867d194a7bef779466a5283953cb2b30d2e84368e80112677cfaa0334097c  tools/python/capstone/sparc.py	BSD-3-Clause
+aef73803efe9a2e0e109fe05e0b791f33e62d41c54ed32cd2773837960d1ddae  tools/python/capstone/sparc_const.py	BSD-3-Clause
+9e75611fb8930ef665b04a80e14ca0735953f69d2f0fdb608f96ea172cef7f2d  tools/python/capstone/systemz.py	BSD-3-Clause
+98ad76240b48eff060f96fc0986933c904cbdfd654866eb49e7ee5879db2908e  tools/python/capstone/sysz_const.py	BSD-3-Clause
+597bf661d25e283c007c9ee76defb422f41e4279aae5bbd8b5736400109cf6b3  tools/python/capstone/tms320c64x.py	BSD-3-Clause
+643aeb59e96e2eb10f6ca4e9d27db9c00d83195cf442dea453418ac2df0cb94b  tools/python/capstone/tms320c64x_const.py	BSD-3-Clause
+6716ed4579dadec5c476a0a704c35421860cdaaf20796c7d9c5ebfceb5c4e3cb  tools/python/capstone/tricore.py	BSD-3-Clause
+95d640cfc8d698f162edc68646c4829cd25289ee47d2869815b33b7839d32bae  tools/python/capstone/tricore_const.py	BSD-3-Clause
+8fb19dfb59cd7175ab0e55b8b7c2d37e150c237ed6060862be6ec3e98bf21d6d  tools/python/capstone/wasm.py	BSD-3-Clause
+e03e231892153456070055f39a53ed3205feeb24e7d768a2b193adcbe26cffc5  tools/python/capstone/wasm_const.py	BSD-3-Clause
+08cbb0a02ff152bcf1fbd7c4f8850b3ade38c25b9f0a6a9b900a55ee75e87c67  tools/python/capstone/x86.py	BSD-3-Clause
+83cf4550d9256f5f9b8e218b9b732e46d83ef602b463a01d6eeb778deb28e040  tools/python/capstone/x86_const.py	BSD-3-Clause
+67a3bab5ec77998bf88f320b61be7110318454be2252ff2a02f42ca4aab56a8c  tools/python/capstone/xcore.py	BSD-3-Clause
+34367710ee0501621fb8b325890cae740ff38075d3ef66b36de9b8b4dcec227f  tools/python/capstone/xcore_const.py	BSD-3-Clause
+ccfffddcd3defb8d899026298af9af43bc186130f8483d77e97c93233d5f27d7  tools/python/libcrypto-3.dll	PSF-2.0
+eff52743773eb550fcc6ce3efc37c85724502233b6b002a35496d828bd7b280a  tools/python/libffi-8.dll	PSF-2.0
+007142039f04d04e0ed607bda53de095e5bc6a8a10d26ecedde94ea7d2d7eefe  tools/python/libssl-3.dll	PSF-2.0
+0c6d6d875da6b6c5141180b7ebfafab6e0ef76bef53a006b7530260f4414f579  tools/python/lz4-4.4.5.dist-info/METADATA	BSD-3-Clause
+16b38c0b66e5cec847e3b2bb1632777af7f79892618745b6eb54ca05a9bf8e81  tools/python/lz4-4.4.5.dist-info/RECORD	BSD-3-Clause
+f143fdc7da6e588d0fd55fddecada831306a7de2cd9b6d424f367f3edaf43575  tools/python/lz4-4.4.5.dist-info/WHEEL	BSD-3-Clause
+a7d65d1dd4dcc86dca5d17d46aa4a1c77669c9b72f55f298e9e2212f2905c0cf  tools/python/lz4-4.4.5.dist-info/licenses/LICENSE	BSD-3-Clause
+717ebf83115474d4a8e344dfc6b1a94c282eedea469b7c96de6da4ee2ad30f32  tools/python/lz4-4.4.5.dist-info/top_level.txt	BSD-3-Clause
+7bff23f8ae13271dfca9c3cd8e864ffe9343a3c2291380f6656978a79d2257ff  tools/python/lz4/__init__.py	BSD-3-Clause
+a1d8664efed26257b07acfe77640db0a35389d17a5a70d7c623cae0db74dabc7  tools/python/lz4/_version.cp312-win_amd64.pyd	BSD-3-Clause
+0d251b4bbccc94a29e2ecf093bdae23813b943f955a1207e9f08237e105e5edd  tools/python/lz4/block/__init__.py	BSD-3-Clause
+d8c5d519e80ec7b517a1a6fa4b6cf905cfd9332ddc311b8f82adaaf0b9982372  tools/python/lz4/block/_block.cp312-win_amd64.pyd	BSD-3-Clause
+64bfdf11fb38e0c9e35c5ad9ecf117393f6a68fab89d25f494685c7d69c2d3cb  tools/python/lz4/frame/__init__.py	BSD-3-Clause
+6515db4ebf899e20e0090460165cb0a01d0589aa1c67c61b1af9b150bd7e877a  tools/python/lz4/frame/_frame.cp312-win_amd64.pyd	BSD-3-Clause
+3791d96d63d972292cad57759b3c6efd91a7eb0b37799fbbfaccc1d5bdfd51d7  tools/python/lz4/version.py	BSD-3-Clause
+4d6f5f81a4bca11191c4c7c6b43632694d0a4ce74e068619d8fdc161d469859a  tools/python/python.exe	PSF-2.0
+fb975a606e7fbf74f64260e3f60c3490b4f74a183c0926fd6ed1ac4c52ac7b1c  tools/python/python3.dll	PSF-2.0
+6fd0248b600c8b1260f70058744a1b9289b1edd49bbf435d15ce39ef236bc579  tools/python/python312._pth	MIT
+9a0e3435aaa680d868150f87ab3e388ad2eebc22f87e036155c7b4eda8cd2120  tools/python/python312.dll	PSF-2.0
+fb131c0ef7e35cc5250a74c8cd18744bf4115fb8163710711f3758d7df3d1f88  tools/python/python312.zip	PSF-2.0
+d4d7181b11db0bd22a6cd5cda6f8583d1f5c77615fd0a6ca33350619d6e0438a  tools/python/select.pyd	PSF-2.0
+208ee1cd3cbad0828433ca7246b05be2b1ff5569983d27d296c0b38888585488  tools/python/unicodedata.pyd	PSF-2.0
+6fcd483933e356688ad94de631e862787cd537b5b579769a485db676b89741eb  tools/python/unicorn-2.1.4.dist-info/METADATA	GPL-2.0
+96442f81cb8b3b78a64b70fc2e82c134936672164ae8b3ccbfcb44f4318fe31f  tools/python/unicorn-2.1.4.dist-info/RECORD	GPL-2.0
+f845f90d0ccd190128c8bf7d43ed0fd3e0fe0976dfa9a7de9da01e89243f51f9  tools/python/unicorn-2.1.4.dist-info/WHEEL	GPL-2.0
+ec0c03f370a783d55b68e240432c15850ec60ac7b8aa1cbb20eafec6dd512b71  tools/python/unicorn-2.1.4.dist-info/top_level.txt	GPL-2.0
+0e8ac7115c755994a968fa865bd1b2f2075edea715c17e91d62af2cc52c13392  tools/python/unicorn/__init__.py	GPL-2.0
+ddadd814eccd0a312bb43da7b4f2298690660bd5698c27edc306b1d981cff972  tools/python/unicorn/arm64_const.py	GPL-2.0
+ace0c3e49f61649034a1bec4279576b67e064df146ea8062c67e68dc14e6eb7b  tools/python/unicorn/arm_const.py	GPL-2.0
+010d85dce84b8f6ffaec3d5420f1b5f7768f859eb831be574c7da23e656ee8f1  tools/python/unicorn/lib/unicorn.dll	GPL-2.0
+af95f32f2810fe19888ac723db70c74c7fb1df2bc8ba3578ede0a28b8eca94a7  tools/python/unicorn/m68k_const.py	GPL-2.0
+087925a25a128662e095bb861af3c38a2a6c522fc21e222e31b71aeacaaa63d3  tools/python/unicorn/mips_const.py	GPL-2.0
+11e0c52a1c137874352119fb3d1621639079feda6574ee575271ef683a0a8f17  tools/python/unicorn/ppc_const.py	GPL-2.0
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  tools/python/unicorn/py.typed	GPL-2.0
+86e08d5f6327d154306d5d02899331892de6f44020ff86900a84d2b212205925  tools/python/unicorn/riscv_const.py	GPL-2.0
+4f6194d1697d8684921782a81f494458dc859f8ebf2f78e30f673bd5f7cd590f  tools/python/unicorn/s390x_const.py	GPL-2.0
+9dd58fa5aeab225a0f8186f653f5c8fc5fd161b75ccc6a541e5af79f36af2698  tools/python/unicorn/sparc_const.py	GPL-2.0
+88310f61e12b731b2550031eb6423fbf815e66428b483132d3df47614c9d53ae  tools/python/unicorn/tricore_const.py	GPL-2.0
+2aed71e6d5bc60807198cdcc3ed43a485a7acae1f41f08d986137afc55df2029  tools/python/unicorn/unicorn.py	GPL-2.0
+c21d7c49f62296591a5f09ed0119ef95083b82f5f3f66b829578784c7b164368  tools/python/unicorn/unicorn_const.py	GPL-2.0
+b82ccc7c00762e10f0326e8d8ad4381872cf531799d5e003ad52c9d7ac61ae42  tools/python/unicorn/unicorn_py2.py	GPL-2.0
+2cd4a0d95ef236b5b9e3efb68b20fb6a6d1fb4190db2e9cc0a6447eb2c0aa755  tools/python/unicorn/unicorn_py3/__init__.py	GPL-2.0
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  tools/python/unicorn/unicorn_py3/arch/__init__.py	GPL-2.0
+d486ff4a9c3f797e5e57a5201a1e2304b97a54b6bc61e320062f1290f4e3dc33  tools/python/unicorn/unicorn_py3/arch/arm.py	GPL-2.0
+2e393f3f863da1576619e03abcbda2a2e2e54d673aac98979cf0b6caed8926b4  tools/python/unicorn/unicorn_py3/arch/arm64.py	GPL-2.0
+b3b8338a85ac74623e7a67dfb4f44dc9933786a329e64d772987490dbf751637  tools/python/unicorn/unicorn_py3/arch/intel.py	GPL-2.0
+525ed179db874a13291f9469bd6243e7293aba17454de9b10a9227106d093787  tools/python/unicorn/unicorn_py3/arch/types.py	GPL-2.0
+b4de7d560790a587157b17edd71c83b4f2d2bade2447d1a5433c497468ac8aeb  tools/python/unicorn/unicorn_py3/unicorn.py	GPL-2.0
+d7663db6425f52838f3e79e45a8fe22b6c02be7edb44367ea2118aec04ee5728  tools/python/unicorn/x86_const.py	GPL-2.0
+052ad6a20d375957e82aa6a3c441ea548d89be0981516ca7eb306e063d5027f4  tools/python/vcruntime140.dll	PSF-2.0
+6a99bc0128e0c7d6cbbf615fcc26909565e17d4ca3451b97f8987f9c6acbc6c8  tools/python/vcruntime140_1.dll	PSF-2.0
